@@ -9,5 +9,4 @@ Maak een bestand AGENTS.md aan in de hoofdmap van mijn website met de volgende i
 - Wijzig geen bestanden die buiten de opdracht vallen.
 - Geef na iedere wijziging een overzicht van wat is aangepast.
 - Voer nooit zonder mijn toestemming een Git commit of Git push uit.
-
 Wijzig geen andere bestanden.

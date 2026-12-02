@@ -892,7 +892,7 @@ a:hover {
 }
 
 html {
-scroll-padding-top: 76px; /* height of sticky header */
+scroll-padding-top: 82px; /* height of sticky header */
 }
 
 a:link {
