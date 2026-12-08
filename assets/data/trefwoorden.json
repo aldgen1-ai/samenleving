@@ -1,0 +1,1461 @@
+{
+  "categorieen": {
+    "samenleving": "Samenleving en verdeeldheid",
+    "demografie": "Bevolking en demografie",
+    "cultuur": "Cultuur en identiteit",
+    "sociaal": "Sociale samenleving",
+    "economie": "Economie en arbeid",
+    "natuur": "Natuur, landbouw en klimaat",
+    "overheid": "Overheid, politiek en democratie",
+    "media": "Media en beeldvorming",
+    "kritisch-denken": "Kritisch denken",
+    "filosofie": "Filosofie en levensbeschouwing",
+    "wetenschap": "Wetenschap en kennis",
+    "biologie": "Biologie en genetica",
+    "gezondheid": "Gezondheid en hersenziekten"
+  },
+  "trefwoorden": [
+    {
+      "id": "adca",
+      "naam": "ADCA",
+      "href": "adca.html",
+      "categorieen": ["gezondheid","biologie"],
+      "synoniemen": ["autosomaal dominante cerebellaire ataxie","spinocerebellaire ataxie","SCA"],
+      "direct": ["hersenziekten","hersenen","dominant","erfelijkheid"],
+      "aanvullend": ["gen","zenuwstelsel"]
+    },
+    {
+      "id": "agnosticisme",
+      "naam": "Agnosticisme",
+      "href": "seculier.html#6",
+      "categorieen": ["filosofie"],
+      "synoniemen": ["agnost"],
+      "direct": ["atheisme","seculier","religie"],
+      "aanvullend": ["wetenschappelijke-methode","naturalisme"]
+    },
+    {
+      "id": "agrarisch-complex",
+      "naam": "Agrarisch-industrieel complex",
+      "href": "landbouw.html#complex",
+      "categorieen": ["natuur","economie"],
+      "synoniemen": ["agro-industrie"],
+      "direct": ["landbouw","landbouwbedrijven","indeling-economie"],
+      "aanvullend": ["veestapel","stikstof-veehouderij"]
+    },
+    {
+      "id": "allel",
+      "naam": "Allel",
+      "href": "cel.html#allel",
+      "categorieen": ["biologie"],
+      "synoniemen": ["allelen","genvariant"],
+      "zoekbegrippen": ["homozygoot","heterozygoot"],
+      "direct": ["gen","dominant","erfelijkheid"],
+      "aanvullend": ["dna","chromosoom"]
+    },
+    {
+      "id": "als",
+      "naam": "ALS",
+      "href": "als.html",
+      "categorieen": ["gezondheid","biologie"],
+      "synoniemen": ["amyotrofische laterale sclerose"],
+      "zoekbegrippen": ["motorneuronen"],
+      "direct": ["hersenziekten","zenuwstelsel","erfelijkheid"],
+      "aanvullend": ["orgaanstelsels","hersenen"]
+    },
+    {
+      "id": "alzheimer",
+      "naam": "Alzheimer",
+      "href": "alzheimer.html",
+      "categorieen": ["gezondheid","biologie"],
+      "synoniemen": ["ziekte van Alzheimer"],
+      "zoekbegrippen": ["dementie","hippocampus","amyloïd","tau"],
+      "direct": ["hersenziekten","hersenen","parkinson"],
+      "aanvullend": ["zenuwstelsel","erfelijkheid"]
+    },
+    {
+      "id": "antroposofie",
+      "naam": "Antroposofie",
+      "href": "esoterie.html#1",
+      "categorieen": ["filosofie"],
+      "direct": ["esoterie","levensbeschouwing"],
+      "aanvullend": ["pseudowetenschap","astrologie"]
+    },
+    {
+      "id": "arbeid",
+      "naam": "Arbeid en arbeidsmarkt",
+      "href": "economie.html#arbeid",
+      "categorieen": ["economie","demografie"],
+      "synoniemen": ["werkgelegenheid"],
+      "zoekbegrippen": ["arbeidsparticipatie","arbeidsproductiviteit","flexibilisering"],
+      "direct": ["arbeidsmigratie","indeling-economie","vergrijzing","verschillen-in-inkomen"],
+      "aanvullend": ["verzorgingsstaat","economie"]
+    },
+    {
+      "id": "arbeidsmigratie",
+      "naam": "Arbeidsmigratie",
+      "href": "migratie.html#3",
+      "categorieen": ["demografie","economie"],
+      "synoniemen": ["arbeidsmigranten","gastarbeiders"],
+      "zoekbegrippen": ["arbeidsmarkttekorten"],
+      "direct": ["migratie","arbeid","integratie"],
+      "aanvullend": ["sdo","welvaart"]
+    },
+    {
+      "id": "asiel",
+      "naam": "Asiel",
+      "href": "migratie.html#8",
+      "categorieen": ["demografie","overheid"],
+      "synoniemen": ["asielaanvragen","asielverzoeken"],
+      "zoekbegrippen": ["nareizigers","asielzoekers"],
+      "direct": ["migratie","bevolking","integratie"],
+      "aanvullend": ["sdo","wonen"]
+    },
+    {
+      "id": "astrologie",
+      "naam": "Astrologie",
+      "href": "esoterie.html#2",
+      "categorieen": ["filosofie","wetenschap"],
+      "synoniemen": ["horoscopen"],
+      "direct": ["esoterie","pseudowetenschap"],
+      "aanvullend": ["het-heelal","kritisch-denken"]
+    },
+    {
+      "id": "atheisme",
+      "naam": "Atheïsme",
+      "href": "seculier.html#5",
+      "categorieen": ["filosofie"],
+      "synoniemen": ["atheïst"],
+      "direct": ["agnosticisme","seculier","religie"],
+      "aanvullend": ["humanisme","levensbeschouwing"]
+    },
+    {
+      "id": "bestuurscultuur",
+      "naam": "Bestuurscultuur",
+      "href": "overheid-en-democratie.html#bestuurscultuur",
+      "categorieen": ["overheid","samenleving"],
+      "synoniemen": ["politieke bestuurscultuur"],
+      "zoekbegrippen": ["poldermodel","politieke integriteit","vertrouwen in de overheid","bureaucratie"],
+      "direct": ["democratie","overheid","politieke-macht","regelgeving"],
+      "aanvullend": ["publieke-opinie","polarisatie"]
+    },
+    {
+      "id": "bevolking",
+      "naam": "Bevolking",
+      "href": "bevolking.html",
+      "categorieen": ["demografie"],
+      "synoniemen": ["Nederlandse bevolking"],
+      "direct": ["demografie","migratie","vergrijzing","generaties","sdo"],
+      "aanvullend": ["integratie","jongeren","ouderen"]
+    },
+    {
+      "id": "bevolkingsgroei",
+      "naam": "Bevolkingsgroei",
+      "href": "demografie.html#groei",
+      "categorieen": ["demografie"],
+      "zoekbegrippen": ["bevolkingsomvang"],
+      "direct": ["demografie","sdo","migratie"],
+      "aanvullend": ["vergrijzing","wonen"]
+    },
+    {
+      "id": "bewustzijn",
+      "naam": "Bewustzijn",
+      "href": "bewustzijn.html",
+      "categorieen": ["filosofie","biologie","gezondheid","wetenschap"],
+      "synoniemen": ["bewuste ervaring"],
+      "zoekbegrippen": ["neurowetenschap","Global Neuronal Workspace Theory","GNWT","Integrated Information Theory","IIT"],
+      "direct": ["hersenen","zenuwstelsel","filosofie-bewustzijn","evolutie"],
+      "aanvullend": ["wetenschap","naturalisme"]
+    },
+    {
+      "id": "biodiversiteit",
+      "naam": "Biodiversiteit",
+      "href": "natuur.html#6",
+      "categorieen": ["natuur","biologie"],
+      "synoniemen": ["soortenrijkdom","biologische diversiteit"],
+      "zoekbegrippen": ["invasieve exoten","natuurbescherming"],
+      "direct": ["natuurgebieden","natuurbeheer","stikstof","soorten"],
+      "aanvullend": ["landbouw","natuurlijk-kapitaal","natuur-en-klimaat"]
+    },
+    {
+      "id": "bodemgebruik",
+      "naam": "Bodemgebruik",
+      "href": "natuur.html#1",
+      "categorieen": ["natuur","economie"],
+      "synoniemen": ["grondgebruik","landgebruik"],
+      "direct": ["natuur","landbouw","natuurgebieden"],
+      "aanvullend": ["natuurlijk-kapitaal","wonen"]
+    },
+    {
+      "id": "cbs",
+      "naam": "CBS",
+      "href": "organisaties.html#cbs",
+      "categorieen": ["wetenschap","demografie","economie"],
+      "synoniemen": ["Centraal Bureau voor de Statistiek"],
+      "direct": ["organisaties","demografie","bevolking"],
+      "aanvullend": ["economie","sdo"]
+    },
+    {
+      "id": "cel",
+      "naam": "Cel",
+      "href": "cel.html#cel",
+      "categorieen": ["biologie"],
+      "synoniemen": ["cellen","celbiologie"],
+      "zoekbegrippen": ["celmembraan","mitochondriën","ribosomen","cytoplasma"],
+      "direct": ["celkern","chromosoom","dna","gen","weefsel"],
+      "aanvullend": ["eerste-cellen","mens"]
+    },
+    {
+      "id": "celkern",
+      "naam": "Celkern",
+      "href": "cel.html#celkern",
+      "categorieen": ["biologie"],
+      "synoniemen": ["nucleus"],
+      "direct": ["cel","chromosoom","dna"],
+      "aanvullend": ["gen","erfelijkheid"]
+    },
+    {
+      "id": "christendom",
+      "naam": "Christendom",
+      "href": "christendom.html",
+      "categorieen": ["filosofie","cultuur"],
+      "synoniemen": ["christelijke kerken"],
+      "zoekbegrippen": ["oosters-orthodox","anglicaans"],
+      "direct": ["religie","religies","katholicisme","protestantisme"],
+      "aanvullend": ["westerse-beschaving","levensbeschouwing"]
+    },
+    {
+      "id": "chromosoom",
+      "naam": "Chromosoom",
+      "href": "cel.html#chromosoom",
+      "categorieen": ["biologie"],
+      "synoniemen": ["chromosomen"],
+      "zoekbegrippen": ["autosomen","geslachtschromosomen","chromatine","telomeren"],
+      "direct": ["celkern","dna","gen","erfelijkheid"],
+      "aanvullend": ["cel","allel"]
+    },
+    {
+      "id": "commerciele-omroepen",
+      "naam": "Commerciële omroepen",
+      "href": "media.html#3",
+      "categorieen": ["media","economie"],
+      "synoniemen": ["commerciële zenders"],
+      "zoekbegrippen": ["RTL","Talpa","SBS6","Net5"],
+      "direct": ["media","publieke-omroep","journalistiek"],
+      "aanvullend": ["beeldvorming","nieuwsplatforms"]
+    },
+    {
+      "id": "complotdenken",
+      "naam": "Complotdenken",
+      "href": "complotdenken.html",
+      "categorieen": ["kritisch-denken","media","samenleving"],
+      "synoniemen": ["complottheorieën","samenzweringstheorieën"],
+      "direct": ["denkfouten","desinformatie","nepnieuws","sociale-media"],
+      "aanvullend": ["kritisch-denken","pseudowetenschap"]
+    },
+    {
+      "id": "cultuur-en-identiteit",
+      "naam": "Cultuur en identiteit",
+      "href": "cultuur-en-identiteit.html",
+      "categorieen": ["cultuur","samenleving"],
+      "synoniemen": ["culturele identiteit"],
+      "direct": ["westerse-beschaving","integratie","normen-en-waarden","sociale-cohesie","levensbeschouwing"],
+      "aanvullend": ["verdeeldheid","bevolking"]
+    },
+    {
+      "id": "dagbladen",
+      "naam": "Dagbladen",
+      "href": "media.html#6",
+      "categorieen": ["media"],
+      "synoniemen": ["kranten","dagkranten"],
+      "zoekbegrippen": ["NRC","AD","Trouw","de Volkskrant","De Telegraaf"],
+      "direct": ["media","journalistiek","nieuwsplatforms","opiniebladen"],
+      "aanvullend": ["publieke-opinie"]
+    },
+    {
+      "id": "demografie",
+      "naam": "Demografie",
+      "href": "demografie.html",
+      "categorieen": ["demografie"],
+      "synoniemen": ["bevolkingsstatistiek","bevolkingsopbouw"],
+      "zoekbegrippen": ["leeftijdsopbouw","bevolkingsdichtheid","bevolking naar herkomst"],
+      "direct": ["bevolking","bevolkingsgroei","vergrijzing","migratie","sdo"],
+      "aanvullend": ["cbs"]
+    },
+    {
+      "id": "denkfouten",
+      "naam": "Denkfouten",
+      "href": "denkfouten.html#denkfouten-lijst",
+      "categorieen": ["kritisch-denken"],
+      "synoniemen": ["cognitieve biases","cognitieve vertekeningen"],
+      "zoekbegrippen": ["bevestigingsbias","bevestigingsvooroordeel","beschikbaarheidsheuristiek","ankerheuristiek","emotioneel denken"],
+      "direct": ["kritisch-denken","vooroordelen","drogredenen","complotdenken"],
+      "aanvullend": ["publieke-opinie","desinformatie"]
+    },
+    {
+      "id": "desinformatie",
+      "naam": "Desinformatie",
+      "href": "desinformatie.html",
+      "categorieen": ["kritisch-denken","media","overheid"],
+      "synoniemen": ["doelbewuste misleiding"],
+      "zoekbegrippen": ["deepfakes","propaganda"],
+      "direct": ["misinformatie","nepnieuws","complotdenken","sociale-media","mediawijsheid"],
+      "aanvullend": ["journalistiek","beeldvorming","kritisch-denken"]
+    },
+    {
+      "id": "dna",
+      "naam": "DNA",
+      "href": "cel.html#dna",
+      "categorieen": ["biologie"],
+      "synoniemen": ["desoxyribonucleïnezuur","deoxyribonucleic acid"],
+      "zoekbegrippen": ["nucleotiden","dubbele helix"],
+      "direct": ["gen","chromosoom","celkern","erfelijkheid"],
+      "aanvullend": ["cel","allel"]
+    },
+    {
+      "id": "dominant",
+      "naam": "Dominant en recessief",
+      "href": "dominant-en-recessief.html",
+      "categorieen": ["biologie","gezondheid"],
+      "synoniemen": ["dominante overerving","recessieve overerving","dominant","recessief"],
+      "zoekbegrippen": ["oogkleur","taaislijmziekte"],
+      "direct": ["erfelijkheid","allel","gen","adca"],
+      "aanvullend": ["chromosoom","dna"]
+    },
+    {
+      "id": "drogredenen",
+      "naam": "Drogredenen",
+      "href": "drogredenen.html#drogredenen-lijst",
+      "categorieen": ["kritisch-denken","wetenschap"],
+      "synoniemen": ["argumentatiefouten","redeneerfouten"],
+      "zoekbegrippen": ["stropop","stroman","vals dilemma","ad hominem","cirkelredenering","cherry picking"],
+      "direct": ["kritisch-denken","denkfouten","vooroordelen"],
+      "aanvullend": ["complotdenken","pseudowetenschap","wetenschappelijke-methode"]
+    },
+    {
+      "id": "durfkapitaal",
+      "naam": "Durfkapitaal",
+      "href": "investering-economie.html#12",
+      "categorieen": ["economie","wetenschap"],
+      "synoniemen": ["venture capital","VC"],
+      "direct": ["investeringen","private-equity"],
+      "aanvullend": ["onderzoek","welvaart"]
+    },
+    {
+      "id": "economie",
+      "naam": "Economie",
+      "href": "economie.html",
+      "categorieen": ["economie"],
+      "synoniemen": ["Nederlandse economie"],
+      "direct": ["indeling-economie","welvaart","arbeid","verschillen-in-inkomen","verzorgingsstaat"],
+      "aanvullend": ["investeringen","landbouw"]
+    },
+    {
+      "id": "indeling-economie",
+      "naam": "Economische sectoren",
+      "href": "indeling-economie.html#1",
+      "categorieen": ["economie"],
+      "synoniemen": ["indeling economie","sectorindeling"],
+      "zoekbegrippen": ["primaire sector","secundaire sector","tertiaire sector","quartaire sector","bruto binnenlands product","bbp"],
+      "direct": ["economie","arbeid","landbouw","welvaart"],
+      "aanvullend": ["investeringen"]
+    },
+    {
+      "id": "eenzaamheid",
+      "naam": "Eenzaamheid",
+      "href": "sociale-samenleving.html#eenzaamheid",
+      "categorieen": ["sociaal","demografie"],
+      "synoniemen": ["sociale isolatie"],
+      "zoekbegrippen": ["individualisering","verenigingsleven"],
+      "direct": ["jongeren","ouderen","sociale-cohesie","solidariteit"],
+      "aanvullend": ["sociale-media","fear-of","kanttekeningen"]
+    },
+    {
+      "id": "erfelijkheid",
+      "naam": "Erfelijkheid",
+      "href": "dominant-en-recessief.html#1",
+      "categorieen": ["biologie","gezondheid"],
+      "synoniemen": ["genetica","overerving"],
+      "zoekbegrippen": ["erfelijke aanleg"],
+      "direct": ["gen","allel","dominant","evolutie"],
+      "aanvullend": ["dna","adca"]
+    },
+    {
+      "id": "esoterie",
+      "naam": "Esoterie",
+      "href": "esoterie.html",
+      "categorieen": ["filosofie"],
+      "synoniemen": ["esoterische levensbeschouwing"],
+      "zoekbegrippen": ["theosofie","spiritisme","soefisme","rozenkruisers"],
+      "direct": ["levensbeschouwing","astrologie","vrijmetselarij","antroposofie"],
+      "aanvullend": ["religie","pseudowetenschap"]
+    },
+    {
+      "id": "evolutie",
+      "naam": "Evolutie",
+      "href": "evolutie.html",
+      "categorieen": ["biologie","wetenschap"],
+      "synoniemen": ["biologische evolutie"],
+      "direct": ["natuurlijke-selectie","soortvorming","soorten","stamboom","erfelijkheid"],
+      "aanvullend": ["biodiversiteit","bewustzijn","oorsprong-leven"]
+    },
+    {
+      "id": "stamboom",
+      "naam": "Evolutionaire stamboom",
+      "href": "soorten.html#11",
+      "categorieen": ["biologie"],
+      "synoniemen": ["levensboom","fylogenetische stamboom"],
+      "direct": ["soorten","taxonomie","evolutie","homo-sapiens"],
+      "aanvullend": ["eerste-cellen","soortvorming"]
+    },
+    {
+      "id": "existentialisme",
+      "naam": "Existentialisme",
+      "href": "seculier.html#4",
+      "categorieen": ["filosofie"],
+      "synoniemen": ["existentiefilosofie"],
+      "direct": ["nihilisme","seculier","levensbeschouwing"],
+      "aanvullend": ["stoicisme","humanisme","bewustzijn"]
+    },
+    {
+      "id": "filosofie-bewustzijn",
+      "naam": "Filosofie van het bewustzijn",
+      "href": "bewustzijn.html#4",
+      "categorieen": ["filosofie","wetenschap","biologie"],
+      "synoniemen": ["geest en lichaam"],
+      "zoekbegrippen": ["Descartes","Heidegger","Carl Jung"],
+      "direct": ["bewustzijn","naturalisme","existentialisme"],
+      "aanvullend": ["hersenen","levensbeschouwing"]
+    },
+    {
+      "id": "fear-of",
+      "naam": "FOMO en andere moderne angsten",
+      "href": "fear-of.html",
+      "categorieen": ["samenleving","sociaal"],
+      "synoniemen": ["FOMO","fear of missing out","fear of"],
+      "zoekbegrippen": ["FOBO","JOMO","coaches"],
+      "direct": ["kanttekeningen","sociale-media"],
+      "aanvullend": ["jongeren","eenzaamheid"]
+    },
+    {
+      "id": "gen",
+      "naam": "Gen",
+      "href": "cel.html#gen",
+      "categorieen": ["biologie"],
+      "synoniemen": ["genen"],
+      "direct": ["dna","allel","chromosoom","erfelijkheid"],
+      "aanvullend": ["cel","dominant"]
+    },
+    {
+      "id": "generaties",
+      "naam": "Generaties",
+      "href": "bevolking.html#generaties",
+      "categorieen": ["demografie","sociaal"],
+      "synoniemen": ["generatieverschillen"],
+      "zoekbegrippen": ["babyboomers","generatie Z"],
+      "direct": ["bevolking","ouderen","jongeren","vergrijzing","solidariteit"],
+      "aanvullend": ["wonen","vooroordelen"]
+    },
+    {
+      "id": "grondwet",
+      "naam": "Grondwet en rechtsstaat",
+      "href": "overheid-en-democratie.html#rechtstaat",
+      "categorieen": ["overheid","cultuur"],
+      "synoniemen": ["grondrechten","constitutionele rechten","rechtstaat","grondwet","rechtsstaat"],
+      "zoekbegrippen": ["trias politica","rechtsgelijkheid","rechtszekerheid","vrijheid van meningsuiting","uitingsvrijheid","persvrijheid"],
+      "direct": ["staatsinrichting","rechterlijke-macht","democratie","regelgeving"],
+      "aanvullend": ["normen-en-waarden"]
+    },
+    {
+      "id": "hedgefondsen",
+      "naam": "Hedgefondsen",
+      "href": "investering-economie.html#13",
+      "categorieen": ["economie"],
+      "synoniemen": ["hedge funds"],
+      "direct": ["investeringen","private-equity"],
+      "aanvullend": ["economie","welvaart"]
+    },
+    {
+      "id": "het-heelal",
+      "naam": "Heelal",
+      "href": "het-heelal.html",
+      "categorieen": ["wetenschap"],
+      "synoniemen": ["astronomie","sterrenkunde","kosmos"],
+      "zoekbegrippen": ["sterrenstelsels","donkere materie","uitdijing","oerknal","big bang","kosmologie"],
+      "direct": ["oerknal","zonnestelsel","oorsprong-leven"],
+      "aanvullend": ["wetenschap","astrologie"]
+    },
+    {
+      "id": "hersenen",
+      "naam": "Hersenen",
+      "href": "zenuwstelsel.html#2",
+      "categorieen": ["biologie","gezondheid"],
+      "synoniemen": ["brein","grote hersenen","kleine hersenen","cerebellum"],
+      "direct": ["zenuwstelsel","bewustzijn","hersenziekten"],
+      "aanvullend": ["adca","alzheimer","parkinson"]
+    },
+    {
+      "id": "hersenziekten",
+      "naam": "Hersenziekten",
+      "href": "hersenziekten.html",
+      "categorieen": ["gezondheid","biologie"],
+      "synoniemen": ["hersenaandoeningen","neurologische aandoeningen"],
+      "direct": ["alzheimer","parkinson","multiple-sclerose","als","adca"],
+      "aanvullend": ["hersenen","zenuwstelsel","erfelijkheid"]
+    },
+    {
+      "id": "homo-sapiens",
+      "naam": "Homo sapiens",
+      "href": "soorten.html#10",
+      "categorieen": ["biologie"],
+      "synoniemen": ["moderne mens","menselijke evolutie"],
+      "direct": ["stamboom","soorten","evolutie","mens"],
+      "aanvullend": ["bewustzijn","uitsterven-mens"]
+    },
+    {
+      "id": "humanisme",
+      "naam": "Humanisme",
+      "href": "seculier.html#2",
+      "categorieen": ["filosofie","cultuur"],
+      "synoniemen": ["seculier humanisme"],
+      "direct": ["seculier","levensbeschouwing","normen-en-waarden"],
+      "aanvullend": ["existentialisme","atheisme"]
+    },
+    {
+      "id": "verschillen-in-inkomen",
+      "naam": "Inkomens en inkomensongelijkheid",
+      "href": "economie.html#inkomens",
+      "categorieen": ["economie","sociaal"],
+      "synoniemen": ["inkomensverschillen","inkomensverdeling"],
+      "zoekbegrippen": ["armoede","herverdeling","vermogensverdeling","belastingen"],
+      "direct": ["sociale-ongelijkheid","verzorgingsstaat","welvaart","arbeid"],
+      "aanvullend": ["economie","wonen"]
+    },
+    {
+      "id": "integratie",
+      "naam": "Integratie",
+      "href": "cultuur-en-identiteit.html#integratie",
+      "categorieen": ["cultuur","demografie"],
+      "synoniemen": ["culturele integratie"],
+      "zoekbegrippen": ["assimilatie","segregatie","multiculturalisme","nationale identiteit"],
+      "direct": ["migratie","sociale-cohesie","cultuur-en-identiteit","arbeidsmigratie"],
+      "aanvullend": ["vooroordelen","asiel","wij-zij-denken"]
+    },
+    {
+      "id": "investeringen",
+      "naam": "Investeringsmaatschappijen",
+      "href": "investering-economie.html",
+      "categorieen": ["economie"],
+      "synoniemen": ["investeringsfondsen","investeerders"],
+      "zoekbegrippen": ["impactinvesteringen","ESG","vermogensfondsen"],
+      "direct": ["private-equity","durfkapitaal","hedgefondsen"],
+      "aanvullend": ["economie","indeling-economie"]
+    },
+    {
+      "id": "irritante-uitspraken",
+      "naam": "Irritante uitspraken",
+      "href": "irritante-uitspraken.html",
+      "categorieen": ["samenleving"],
+      "synoniemen": ["stellige uitspraken"],
+      "direct": ["kanttekeningen","verdeeldheid"],
+      "aanvullend": ["wonen","migratie","ouderen"]
+    },
+    {
+      "id": "jeugdzorg",
+      "naam": "Jeugdzorg",
+      "href": "jongeren.html#4",
+      "categorieen": ["sociaal"],
+      "synoniemen": ["jeugdhulp","jeugdbescherming"],
+      "direct": ["jongeren","verzorgingsstaat"],
+      "aanvullend": ["eenzaamheid","sociale-ongelijkheid","overheid"]
+    },
+    {
+      "id": "jongeren",
+      "naam": "Jongeren",
+      "href": "jongeren.html",
+      "categorieen": ["demografie","sociaal"],
+      "synoniemen": ["jeugd","gelukkige jeugd"],
+      "direct": ["jeugdzorg","generaties","eenzaamheid"],
+      "aanvullend": ["sociale-media","fear-of","sociale-ongelijkheid"]
+    },
+    {
+      "id": "journalistiek",
+      "naam": "Journalistiek",
+      "href": "media-en-beeldvorming.html#journalistiek",
+      "categorieen": ["media","overheid"],
+      "synoniemen": ["journalistieke berichtgeving"],
+      "zoekbegrippen": ["framing","agendasetting","objectiviteit","politieke positionering"],
+      "direct": ["media","beeldvorming","publieke-opinie","grondwet"],
+      "aanvullend": ["desinformatie","publieke-omroep"]
+    },
+    {
+      "id": "kanttekeningen",
+      "naam": "Kanttekeningen",
+      "href": "kanttekeningen.html",
+      "categorieen": ["samenleving"],
+      "synoniemen": ["maatschappelijke columns"],
+      "direct": ["verdeeldheid","irritante-uitspraken","fear-of"],
+      "aanvullend": ["wonen","eenzaamheid","stikstof","publieke-opinie"]
+    },
+    {
+      "id": "katholicisme",
+      "naam": "Katholicisme",
+      "href": "christendom.html#3",
+      "categorieen": ["filosofie","cultuur"],
+      "synoniemen": ["Rooms-Katholieke Kerk","rooms-katholiek"],
+      "direct": ["christendom","protestantisme","religies"],
+      "aanvullend": ["religie","westerse-beschaving"]
+    },
+    {
+      "id": "kennis",
+      "naam": "Kennisinfrastructuur",
+      "href": "kennisinfrastructuur.html",
+      "categorieen": ["wetenschap","economie"],
+      "synoniemen": ["kennisstelsel"],
+      "zoekbegrippen": ["universiteiten","hogescholen","publieke onderzoeksinstellingen"],
+      "direct": ["onderzoek","organisaties","kennisorganisaties-per-onderwerp","wetenschap"],
+      "aanvullend": ["nwo","knaw"]
+    },
+    {
+      "id": "organisaties",
+      "naam": "Kennisorganisaties",
+      "href": "organisaties.html",
+      "categorieen": ["wetenschap","overheid"],
+      "synoniemen": ["organisaties","kennisinstituten"],
+      "zoekbegrippen": ["planbureaus","adviesraden","CPB","SCP","PBL","RIVM","TNO","onderzoeksinstituten"],
+      "direct": ["kennis","kennisorganisaties-per-onderwerp","nwo","knaw","cbs"],
+      "aanvullend": ["natuurorganisaties","onderzoek"]
+    },
+    {
+      "id": "kennisorganisaties-per-onderwerp",
+      "naam": "Kennisorganisaties per onderwerp",
+      "href": "tags.html",
+      "categorieen": ["wetenschap","overheid"],
+      "synoniemen": ["organisaties per thema","tags"],
+      "direct": ["organisaties","kennis","overheid"],
+      "aanvullend": ["onderzoek","nwo","knaw"]
+    },
+    {
+      "id": "klimaatbeleid",
+      "naam": "Klimaatverandering en klimaatbeleid",
+      "href": "natuur-en-klimaat.html#klimaatbeleid",
+      "categorieen": ["natuur","overheid","economie"],
+      "synoniemen": ["opwarming van de aarde","klimaatcrisis"],
+      "zoekbegrippen": ["energietransitie","klimaatadaptatie","broeikasgassen","kernenergie","hernieuwbare energie"],
+      "direct": ["natuur-en-klimaat","regelgeving","welvaart","uitsterven-mens"],
+      "aanvullend": ["biodiversiteit","natuurlijk-kapitaal","kanttekeningen"]
+    },
+    {
+      "id": "knaw",
+      "naam": "KNAW",
+      "href": "organisaties.html#knaw",
+      "categorieen": ["wetenschap"],
+      "synoniemen": ["Koninklijke Nederlandse Akademie van Wetenschappen"],
+      "direct": ["organisaties","kennis","nwo","onderzoek"],
+      "aanvullend": ["kennisorganisaties-per-onderwerp"]
+    },
+    {
+      "id": "kritisch-denken",
+      "naam": "Kritisch denken",
+      "href": "kritisch-denken.html",
+      "categorieen": ["kritisch-denken","wetenschap"],
+      "synoniemen": ["kritisch redeneren","critical thinking"],
+      "zoekbegrippen": ["kennis en logica","valkuilen","emotie boven ratio"],
+      "direct": ["denkfouten","drogredenen","vooroordelen","complotdenken","desinformatie","nepnieuws","pseudowetenschap"],
+      "aanvullend": ["wetenschap"]
+    },
+    {
+      "id": "landbouw",
+      "naam": "Landbouw",
+      "href": "landbouw.html",
+      "categorieen": ["natuur","economie"],
+      "synoniemen": ["agrarische sector"],
+      "direct": ["agrarisch-complex","landbouwbedrijven","veestapel","stikstof-veehouderij","indeling-economie"],
+      "aanvullend": ["bodemgebruik","biodiversiteit","welvaart"]
+    },
+    {
+      "id": "landbouwbedrijven",
+      "naam": "Landbouwbedrijven",
+      "href": "landbouw.html#bedrijven",
+      "categorieen": ["natuur","economie"],
+      "synoniemen": ["agrarische bedrijven"],
+      "zoekbegrippen": ["akkerbouw","tuinbouw"],
+      "direct": ["landbouw","agrarisch-complex","veestapel"],
+      "aanvullend": ["bodemgebruik","indeling-economie"]
+    },
+    {
+      "id": "levensbeschouwing",
+      "naam": "Levensbeschouwing",
+      "href": "levensbeschouwing.html",
+      "categorieen": ["filosofie","cultuur"],
+      "synoniemen": ["wereldbeschouwing","levensvisie"],
+      "zoekbegrippen": ["zingeving","mensbeeld","ethiek"],
+      "direct": ["religie","seculier","esoterie","normen-en-waarden"],
+      "aanvullend": ["cultuur-en-identiteit","kritisch-denken"]
+    },
+    {
+      "id": "links-en-rechts",
+      "naam": "Links en rechts in de politiek",
+      "href": "verdeeldheid.html#links-en-rechts",
+      "categorieen": ["overheid","samenleving"],
+      "synoniemen": ["links en rechts","politiek links","politiek rechts"],
+      "direct": ["populisme","verschillen-in-inkomen","democratie"],
+      "aanvullend": ["publieke-opinie","cultuur-en-identiteit"]
+    },
+    {
+      "id": "beeldvorming",
+      "naam": "Media en beeldvorming",
+      "href": "media-en-beeldvorming.html",
+      "categorieen": ["media","samenleving"],
+      "synoniemen": ["mediamacht"],
+      "direct": ["journalistiek","sociale-media","publieke-opinie","desinformatie","media"],
+      "aanvullend": ["vooroordelen","polarisatie","ouderen"]
+    },
+    {
+      "id": "mediawijsheid",
+      "naam": "Mediawijsheid en factchecking",
+      "href": "media-en-beeldvorming.html#desinformatie",
+      "categorieen": ["media","kritisch-denken"],
+      "synoniemen": ["feitencontrole","factcheck","fact-checking"],
+      "zoekbegrippen": ["broncontrole"],
+      "direct": ["misinformatie","nepnieuws","desinformatie","kritisch-denken"],
+      "aanvullend": ["journalistiek","wetenschappelijke-methode"]
+    },
+    {
+      "id": "mens",
+      "naam": "Menselijk lichaam",
+      "href": "de-mens.html",
+      "categorieen": ["biologie","gezondheid"],
+      "synoniemen": ["de mens","anatomie","mens"],
+      "zoekbegrippen": ["organisme","organen","samenstelling"],
+      "direct": ["orgaanstelsels","weefsel","cel","zenuwstelsel"],
+      "aanvullend": ["homo-sapiens","bewustzijn"]
+    },
+    {
+      "id": "migratie",
+      "naam": "Migratie",
+      "href": "migratie.html",
+      "categorieen": ["demografie","cultuur","economie"],
+      "synoniemen": ["migranten","landverhuizing"],
+      "zoekbegrippen": ["immigratie","emigratie"],
+      "direct": ["arbeidsmigratie","asiel","bevolking","integratie"],
+      "aanvullend": ["sdo","demografie","wonen"]
+    },
+    {
+      "id": "misinformatie",
+      "naam": "Misinformatie",
+      "href": "kritisch-denken.html#3",
+      "categorieen": ["kritisch-denken","media"],
+      "synoniemen": ["onbedoeld onjuiste informatie"],
+      "direct": ["desinformatie","nepnieuws","mediawijsheid"],
+      "aanvullend": ["sociale-media","beeldvorming","kritisch-denken"]
+    },
+    {
+      "id": "multiple-sclerose",
+      "naam": "Multiple sclerose",
+      "href": "multiple-sclerose.html",
+      "categorieen": ["gezondheid","biologie"],
+      "synoniemen": ["MS"],
+      "zoekbegrippen": ["myeline","witte stof"],
+      "direct": ["hersenziekten","zenuwstelsel","hersenen"],
+      "aanvullend": ["erfelijkheid","orgaanstelsels"]
+    },
+    {
+      "id": "naturalisme",
+      "naam": "Naturalisme",
+      "href": "seculier.html#3",
+      "categorieen": ["filosofie","wetenschap"],
+      "synoniemen": ["filosofisch naturalisme"],
+      "direct": ["seculier","levensbeschouwing","wetenschap"],
+      "aanvullend": ["agnosticisme","bewustzijn"]
+    },
+    {
+      "id": "natuur-en-klimaat",
+      "naam": "Natuur en klimaat",
+      "href": "natuur-en-klimaat.html",
+      "categorieen": ["natuur"],
+      "synoniemen": ["natuur- en klimaatvraagstukken"],
+      "direct": ["natuur","biodiversiteit","stikstof","landbouw","klimaatbeleid"],
+      "aanvullend": ["regelgeving","welvaart"]
+    },
+    {
+      "id": "natuur",
+      "naam": "Natuur in Nederland",
+      "href": "natuur.html",
+      "categorieen": ["natuur"],
+      "synoniemen": ["Nederlandse natuur","natuur"],
+      "direct": ["natuurgebieden","natuurbeheer","natuurlijk-kapitaal","biodiversiteit","natuurwetgeving"],
+      "aanvullend": ["bodemgebruik","stikstof","landbouw"]
+    },
+    {
+      "id": "natuurbeheer",
+      "naam": "Natuurbeheer",
+      "href": "natuur.html#5",
+      "categorieen": ["natuur"],
+      "synoniemen": ["terreinbeheer"],
+      "direct": ["natuurgebieden","natuurorganisaties","biodiversiteit","natuurwetgeving"],
+      "aanvullend": ["stikstof","natuur"]
+    },
+    {
+      "id": "natuurgebieden",
+      "naam": "Natuurgebieden",
+      "href": "natuur.html#4",
+      "categorieen": ["natuur"],
+      "synoniemen": ["nationale parken","NNN","Natuurnetwerk Nederland"],
+      "zoekbegrippen": ["Natura 2000"],
+      "direct": ["natuur","natuurbeheer","natuurwetgeving","biodiversiteit"],
+      "aanvullend": ["bodemgebruik","stikstof"]
+    },
+    {
+      "id": "natuurlijk-kapitaal",
+      "naam": "Natuurlijk kapitaal",
+      "href": "natuur.html#2",
+      "categorieen": ["natuur","economie"],
+      "synoniemen": ["ecosysteemdiensten"],
+      "direct": ["natuur","biodiversiteit","welvaart","bodemgebruik"],
+      "aanvullend": ["landbouw","klimaatbeleid"]
+    },
+    {
+      "id": "natuurlijke-selectie",
+      "naam": "Natuurlijke selectie",
+      "href": "evolutie.html#1",
+      "categorieen": ["biologie","wetenschap"],
+      "synoniemen": ["selectiedruk","darwinisme"],
+      "zoekbegrippen": ["variatie","gemeenschappelijke afstamming"],
+      "direct": ["evolutie","soortvorming","erfelijkheid"],
+      "aanvullend": ["biodiversiteit","stamboom"]
+    },
+    {
+      "id": "natuurorganisaties",
+      "naam": "Natuurorganisaties",
+      "href": "natuur.html#5a",
+      "categorieen": ["natuur","wetenschap"],
+      "zoekbegrippen": ["NDFF","Nationale Databank Flora en Fauna"],
+      "direct": ["natuurbeheer","natuurgebieden","organisaties"],
+      "aanvullend": ["biodiversiteit","kennis"]
+    },
+    {
+      "id": "natuurwetgeving",
+      "naam": "Natuurwetgeving",
+      "href": "natuur.html#3",
+      "categorieen": ["natuur","overheid"],
+      "synoniemen": ["natuurwetten","natuurbeschermingsrecht"],
+      "zoekbegrippen": ["Omgevingswet","Habitatrichtlijn","Vogelrichtlijn"],
+      "direct": ["regelgeving","natuurgebieden","natuurbeheer","stikstof"],
+      "aanvullend": ["biodiversiteit","grondwet"]
+    },
+    {
+      "id": "media",
+      "naam": "Nederlandse media",
+      "href": "media.html",
+      "categorieen": ["media"],
+      "synoniemen": ["media","mediaoverzicht","medialandschap"],
+      "direct": ["publieke-omroep","commerciele-omroepen","nieuwsplatforms","opiniebladen","dagbladen","journalistiek"],
+      "aanvullend": ["beeldvorming"]
+    },
+    {
+      "id": "samenleving",
+      "naam": "Nederlandse samenleving",
+      "href": "index.html",
+      "categorieen": ["samenleving"],
+      "synoniemen": ["maatschappij"],
+      "direct": ["verdeeldheid","cultuur-en-identiteit","bevolking","sociale-samenleving"],
+      "aanvullend": ["economie","democratie"]
+    },
+    {
+      "id": "nepnieuws",
+      "naam": "Nepnieuws",
+      "href": "nepnieuws.html",
+      "categorieen": ["media","kritisch-denken"],
+      "synoniemen": ["fake news","hoax"],
+      "direct": ["desinformatie","misinformatie","complotdenken","mediawijsheid"],
+      "aanvullend": ["journalistiek","sociale-media","kritisch-denken"]
+    },
+    {
+      "id": "nihilisme",
+      "naam": "Nihilisme",
+      "href": "seculier.html#8",
+      "categorieen": ["filosofie"],
+      "synoniemen": ["filosofisch nihilisme"],
+      "direct": ["existentialisme","seculier","levensbeschouwing"],
+      "aanvullend": ["stoicisme","normen-en-waarden"]
+    },
+    {
+      "id": "normen-en-waarden",
+      "naam": "Normen en waarden",
+      "href": "cultuur-en-identiteit.html#normen-en-waarden",
+      "categorieen": ["cultuur","filosofie"],
+      "synoniemen": ["maatschappelijke waarden"],
+      "zoekbegrippen": ["traditionele waarden","progressieve waarden","moreel relativisme"],
+      "direct": ["cultuur-en-identiteit","sociale-cohesie","levensbeschouwing","solidariteit"],
+      "aanvullend": ["grondwet"]
+    },
+    {
+      "id": "nwo",
+      "naam": "NWO",
+      "href": "organisaties.html#nwo",
+      "categorieen": ["wetenschap"],
+      "synoniemen": ["Nederlandse Organisatie voor Wetenschappelijk Onderzoek"],
+      "direct": ["organisaties","kennis","knaw","onderzoek"],
+      "aanvullend": ["kennisorganisaties-per-onderwerp"]
+    },
+    {
+      "id": "onderzoek",
+      "naam": "Onderzoek en ontwikkeling bij bedrijven",
+      "href": "kennisinfrastructuur.html#1",
+      "categorieen": ["wetenschap","economie"],
+      "synoniemen": ["R&D","research and development"],
+      "zoekbegrippen": ["innovatie","onderzoek bij bedrijven"],
+      "direct": ["kennis","wetenschap","organisaties","durfkapitaal"],
+      "aanvullend": ["wetenschappelijke-methode","knaw"]
+    },
+    {
+      "id": "nieuwsplatforms",
+      "naam": "Online nieuws- en opinieplatforms",
+      "href": "media.html#4",
+      "categorieen": ["media"],
+      "synoniemen": ["nieuwssites","online nieuwsmedia"],
+      "zoekbegrippen": ["NU.nl","Follow the Money","Google Nieuws","De Correspondent"],
+      "direct": ["media","journalistiek","dagbladen","opiniebladen"],
+      "aanvullend": ["sociale-media","publieke-opinie"]
+    },
+    {
+      "id": "eerste-cellen",
+      "naam": "Ontstaan van de eerste cellen",
+      "href": "het-begin-van-alles.html#3",
+      "categorieen": ["biologie","wetenschap"],
+      "synoniemen": ["protocellen","LUCA","laatste universele gemeenschappelijke voorouder"],
+      "direct": ["oorsprong-leven","cel","soorten"],
+      "aanvullend": ["evolutie","dna","van-begin-tot-eind"]
+    },
+    {
+      "id": "oerknal",
+      "naam": "Ontstaan van het heelal",
+      "href": "het-begin-van-alles.html#1",
+      "categorieen": ["wetenschap","filosofie"],
+      "synoniemen": ["iets uit niets"],
+      "zoekbegrippen": ["multiversum","kwantummechanica"],
+      "direct": ["het-heelal","oorsprong-leven","zonnestelsel"],
+      "aanvullend": ["wetenschap","levensbeschouwing"]
+    },
+    {
+      "id": "soortvorming",
+      "naam": "Ontstaan van soorten",
+      "href": "het-begin-van-alles.html#4",
+      "categorieen": ["biologie","wetenschap"],
+      "synoniemen": ["soortvorming","speciatie"],
+      "direct": ["evolutie","natuurlijke-selectie","soorten","stamboom"],
+      "aanvullend": ["biodiversiteit","taxonomie","van-begin-tot-eind"]
+    },
+    {
+      "id": "oorsprong-leven",
+      "naam": "Oorsprong van het leven",
+      "href": "het-begin-van-alles.html#2",
+      "categorieen": ["wetenschap","biologie"],
+      "synoniemen": ["abiogenese","ontstaan van het eerste leven"],
+      "zoekbegrippen": ["oersoephypothese","RNA-wereldhypothese","panspermie"],
+      "direct": ["eerste-cellen","evolutie","oerknal"],
+      "aanvullend": ["het-heelal","cel"]
+    },
+    {
+      "id": "oorsprong-religie",
+      "naam": "Oorsprong van religie",
+      "href": "religie.html#2",
+      "categorieen": ["filosofie","wetenschap"],
+      "synoniemen": ["ontstaan van godsdienst"],
+      "zoekbegrippen": ["cognitieve wetenschap van religie","evolutionaire psychologie","sociologie van religie"],
+      "direct": ["religie","religies","levensbeschouwing"],
+      "aanvullend": ["evolutie","bewustzijn","wetenschap"]
+    },
+    {
+      "id": "opiniebladen",
+      "naam": "Opiniebladen",
+      "href": "media.html#5",
+      "categorieen": ["media"],
+      "synoniemen": ["opiniemagazines"],
+      "zoekbegrippen": ["EW","De Groene Amsterdammer","Vrij Nederland"],
+      "direct": ["media","dagbladen","nieuwsplatforms","publieke-opinie"],
+      "aanvullend": ["journalistiek"]
+    },
+    {
+      "id": "orgaanstelsels",
+      "naam": "Orgaanstelsels",
+      "href": "orgaanstelsels.html",
+      "categorieen": ["biologie","gezondheid"],
+      "synoniemen": ["orgaanstelsel","lichaamsstelsels"],
+      "zoekbegrippen": ["hart- en vaatstelsel","spijsvertering","immuunsysteem","ademhaling","skelet","spierstelsel","hormoonstelsel"],
+      "direct": ["mens","weefsel","zenuwstelsel"],
+      "aanvullend": ["cel","hersenziekten"]
+    },
+    {
+      "id": "ouderen",
+      "naam": "Ouderen",
+      "href": "ouderen.html",
+      "categorieen": ["demografie","sociaal","media"],
+      "synoniemen": ["senioren","ouder worden"],
+      "direct": ["vergrijzing","generaties","eenzaamheid","beeldvorming"],
+      "aanvullend": ["wonen","solidariteit","vooroordelen"]
+    },
+    {
+      "id": "over-deze-website",
+      "naam": "Over deze website",
+      "href": "over-deze-website.html",
+      "categorieen": ["samenleving"],
+      "synoniemen": ["Samenleving-website"],
+      "zoekbegrippen": ["doel van de website"],
+      "direct": ["verdeeldheid","kanttekeningen"],
+      "aanvullend": ["onderzoek"]
+    },
+    {
+      "id": "overheid",
+      "naam": "Overheid",
+      "href": "overheid.html",
+      "categorieen": ["overheid"],
+      "synoniemen": ["openbaar bestuur"],
+      "zoekbegrippen": ["ministeries","decentrale overheid","gemeenten","provincies","waterschappen"],
+      "direct": ["staatsinrichting","rijksoverheid","rechterlijke-macht","democratie"],
+      "aanvullend": ["grondwet","regelgeving","kennisorganisaties-per-onderwerp"]
+    },
+    {
+      "id": "democratie",
+      "naam": "Overheid en democratie",
+      "href": "overheid-en-democratie.html",
+      "categorieen": ["overheid","samenleving"],
+      "synoniemen": ["democratisch bestuur"],
+      "zoekbegrippen": ["parlementaire democratie","directe democratie","democratie"],
+      "direct": ["overheid","bestuurscultuur","grondwet","politieke-macht","regelgeving"],
+      "aanvullend": ["verdeeldheid"]
+    },
+    {
+      "id": "parkinson",
+      "naam": "Parkinson",
+      "href": "parkinson.html",
+      "categorieen": ["gezondheid","biologie"],
+      "synoniemen": ["ziekte van Parkinson"],
+      "zoekbegrippen": ["dopamine"],
+      "direct": ["hersenziekten","hersenen","alzheimer"],
+      "aanvullend": ["zenuwstelsel","erfelijkheid"]
+    },
+    {
+      "id": "polarisatie",
+      "naam": "Polarisatie",
+      "href": "verdeeldheid.html#polarisatie",
+      "categorieen": ["samenleving","media"],
+      "synoniemen": ["verharding van tegenstellingen"],
+      "direct": ["verdeeldheid","wij-zij-denken","sociale-media","publieke-opinie"],
+      "aanvullend": ["denkfouten","kanttekeningen"]
+    },
+    {
+      "id": "politieke-macht",
+      "naam": "Politieke macht",
+      "href": "overheid-en-democratie.html#politieke-macht",
+      "categorieen": ["overheid","samenleving","media"],
+      "synoniemen": ["politieke invloed"],
+      "zoekbegrippen": ["coalitievorming","politieke partijen","lobbyisme","tegenmacht","volksvertegenwoordiging","Europese Unie"],
+      "direct": ["democratie","bestuurscultuur","staatsinrichting","publieke-opinie"],
+      "aanvullend": ["media","links-en-rechts","grondwet"]
+    },
+    {
+      "id": "populisme",
+      "naam": "Populisme",
+      "href": "verdeeldheid.html#populisme",
+      "categorieen": ["samenleving","overheid"],
+      "synoniemen": ["populistisch"],
+      "direct": ["verdeeldheid","polarisatie","links-en-rechts"],
+      "aanvullend": ["bestuurscultuur","democratie"]
+    },
+    {
+      "id": "private-equity",
+      "naam": "Private equity",
+      "href": "investering-economie.html#11",
+      "categorieen": ["economie"],
+      "synoniemen": ["PE"],
+      "direct": ["investeringen","durfkapitaal","hedgefondsen"],
+      "aanvullend": ["economie","welvaart"]
+    },
+    {
+      "id": "protestantisme",
+      "naam": "Protestantisme",
+      "href": "christendom.html#4",
+      "categorieen": ["filosofie","cultuur"],
+      "synoniemen": ["Protestantse Kerk in Nederland","PKN"],
+      "zoekbegrippen": ["gereformeerde kerken"],
+      "direct": ["christendom","katholicisme","religies"],
+      "aanvullend": ["religie","westerse-beschaving"]
+    },
+    {
+      "id": "pseudowetenschap",
+      "naam": "Pseudowetenschap",
+      "href": "pseudowetenschap.html",
+      "categorieen": ["kritisch-denken","wetenschap"],
+      "synoniemen": ["schijnwetenschap","pseudo-wetenschap"],
+      "zoekbegrippen": ["homeopathie","creationisme","bioresonantie"],
+      "direct": ["wetenschap","wetenschappelijke-methode","kritisch-denken","complotdenken"],
+      "aanvullend": ["astrologie","desinformatie"]
+    },
+    {
+      "id": "publieke-omroep",
+      "naam": "Publieke omroep",
+      "href": "media.html#1",
+      "categorieen": ["media"],
+      "synoniemen": ["publieke omroepverenigingen"],
+      "zoekbegrippen": ["AVROTROS","BNNVARA","KRO-NCRV","VPRO","EO","MAX","PowNed","WNL","omroep HUMAN"],
+      "direct": ["media","publieke-omroep-taken","commerciele-omroepen","journalistiek"],
+      "aanvullend": ["beeldvorming"]
+    },
+    {
+      "id": "publieke-omroep-taken",
+      "naam": "Publieke omroeporganisaties met een taak",
+      "href": "media.html#2",
+      "categorieen": ["media"],
+      "zoekbegrippen": ["NPO","NTR"],
+      "direct": ["publieke-omroep","media","journalistiek"],
+      "aanvullend": ["commerciele-omroepen"]
+    },
+    {
+      "id": "publieke-opinie",
+      "naam": "Publieke opinie",
+      "href": "media-en-beeldvorming.html#publieke-opinie",
+      "categorieen": ["media","overheid","samenleving"],
+      "synoniemen": ["publieke meningsvorming","opinievorming"],
+      "zoekbegrippen": ["groepsdenken","opiniepeilingen","zwijgspiraal"],
+      "direct": ["beeldvorming","journalistiek","sociale-media","politieke-macht"],
+      "aanvullend": ["polarisatie","vooroordelen"]
+    },
+    {
+      "id": "rechterlijke-macht",
+      "naam": "Rechterlijke macht",
+      "href": "overheid.html#5",
+      "categorieen": ["overheid"],
+      "synoniemen": ["rechtspraak","rechterlijke organisatie"],
+      "zoekbegrippen": ["Openbaar Ministerie","OM","Hoge Raad","gerechtshof"],
+      "direct": ["grondwet","staatsinrichting","overheid"],
+      "aanvullend": ["regelgeving","politieke-macht"]
+    },
+    {
+      "id": "regelgeving",
+      "naam": "Regelgeving",
+      "href": "overheid-en-democratie.html#regelgeving",
+      "categorieen": ["overheid"],
+      "synoniemen": ["wet- en regelgeving"],
+      "zoekbegrippen": ["regeldruk","handhaving","deregulering"],
+      "direct": ["overheid","bestuurscultuur","grondwet"],
+      "aanvullend": ["natuurwetgeving","stikstof","klimaatbeleid"]
+    },
+    {
+      "id": "religie",
+      "naam": "Religie",
+      "href": "religie.html",
+      "categorieen": ["filosofie","cultuur"],
+      "synoniemen": ["godsdienst","geloof"],
+      "zoekbegrippen": ["religieuze argumenten"],
+      "direct": ["levensbeschouwing","oorsprong-religie","religies","christendom","seculier"],
+      "aanvullend": ["normen-en-waarden","atheisme"]
+    },
+    {
+      "id": "religies",
+      "naam": "Religies wereldwijd",
+      "href": "religie.html#4",
+      "categorieen": ["filosofie","cultuur"],
+      "synoniemen": ["wereldreligies","wereldgodsdiensten"],
+      "zoekbegrippen": ["islam","jodendom","boeddhisme","hindoeïsme","sikhisme","taoïsme"],
+      "direct": ["religie","christendom","oorsprong-religie"],
+      "aanvullend": ["cultuur-en-identiteit","levensbeschouwing"]
+    },
+    {
+      "id": "rijksoverheid",
+      "naam": "Rijksoverheid",
+      "href": "overheid.html#2",
+      "categorieen": ["overheid"],
+      "synoniemen": ["centrale overheid"],
+      "direct": ["overheid","staatsinrichting","regelgeving"],
+      "aanvullend": ["bestuurscultuur","rechterlijke-macht"]
+    },
+    {
+      "id": "sdo",
+      "naam": "SDO 2050",
+      "href": "sdo-2050.html",
+      "categorieen": ["demografie","sociaal","overheid"],
+      "synoniemen": ["SDO","Staatscommissie Demografische Ontwikkelingen 2050","Staatscommissie 2050"],
+      "zoekbegrippen": ["bevolkingsprognoses","publieke voorzieningen"],
+      "direct": ["bevolking","demografie","bevolkingsgroei","vergrijzing","migratie"],
+      "aanvullend": ["wonen","sociale-cohesie","verzorgingsstaat"]
+    },
+    {
+      "id": "seculier",
+      "naam": "Seculiere levensbeschouwing",
+      "href": "seculier.html",
+      "categorieen": ["filosofie","cultuur"],
+      "synoniemen": ["seculier","wereldlijk"],
+      "direct": ["levensbeschouwing","humanisme","atheisme","agnosticisme","naturalisme"],
+      "aanvullend": ["religie","existentialisme","stoicisme"]
+    },
+    {
+      "id": "sociale-cohesie",
+      "naam": "Sociale cohesie en bevolkingsgroei",
+      "href": "sdo-2050.html#3.1",
+      "categorieen": ["cultuur","sociaal","samenleving"],
+      "synoniemen": ["sociale cohesie","sociale samenhang"],
+      "zoekbegrippen": ["gematigde bevolkingsgroei","bevolkingskrimp"],
+      "direct": ["integratie","solidariteit","verdeeldheid"],
+      "aanvullend": ["sdo","eenzaamheid","normen-en-waarden"]
+    },
+    {
+      "id": "sociale-media",
+      "naam": "Sociale media",
+      "href": "media-en-beeldvorming.html#sociale-media",
+      "categorieen": ["media","samenleving","kritisch-denken"],
+      "synoniemen": ["social media","socialemediaplatforms"],
+      "zoekbegrippen": ["filterbubbels","echokamers","algoritmen","influencers","online polarisatie"],
+      "direct": ["beeldvorming","polarisatie","desinformatie","publieke-opinie"],
+      "aanvullend": ["eenzaamheid","complotdenken","grondwet"]
+    },
+    {
+      "id": "sociale-ongelijkheid",
+      "naam": "Sociale ongelijkheid",
+      "href": "sociale-samenleving.html#sociale-ongelijkheid",
+      "categorieen": ["sociaal","economie"],
+      "synoniemen": ["maatschappelijke ongelijkheid"],
+      "zoekbegrippen": ["kansengelijkheid","sociale mobiliteit","regionale ongelijkheid"],
+      "direct": ["verschillen-in-inkomen","verzorgingsstaat","wonen","solidariteit"],
+      "aanvullend": ["welvaart","jeugdzorg"]
+    },
+    {
+      "id": "sociale-samenleving",
+      "naam": "Sociale samenleving",
+      "href": "sociale-samenleving.html",
+      "categorieen": ["sociaal"],
+      "synoniemen": ["sociale vraagstukken"],
+      "direct": ["wonen","eenzaamheid","solidariteit","sociale-ongelijkheid"],
+      "aanvullend": ["sociale-cohesie","welvaart"]
+    },
+    {
+      "id": "solidariteit",
+      "naam": "Solidariteit",
+      "href": "sociale-samenleving.html#solidariteit",
+      "categorieen": ["sociaal","demografie","economie"],
+      "synoniemen": ["generatiesolidariteit","wederkerigheid"],
+      "zoekbegrippen": ["mantelzorg","vrijwilligerswerk"],
+      "direct": ["sociale-cohesie","verzorgingsstaat","vergrijzing","sociale-ongelijkheid"],
+      "aanvullend": ["generaties","normen-en-waarden","eenzaamheid"]
+    },
+    {
+      "id": "soorten",
+      "naam": "Soorten en verwantschap",
+      "href": "soorten.html",
+      "categorieen": ["biologie","natuur"],
+      "synoniemen": ["evolutionaire verwantschap","soorten"],
+      "zoekbegrippen": ["archaea","bacteriën","eukaryoten","zoogdieren","primaten"],
+      "direct": ["taxonomie","stamboom","evolutie","soortvorming"],
+      "aanvullend": ["biodiversiteit","homo-sapiens","eerste-cellen"]
+    },
+    {
+      "id": "staatsinrichting",
+      "naam": "Staatsinrichting",
+      "href": "overheid.html#1",
+      "categorieen": ["overheid"],
+      "synoniemen": ["inrichting van de staat","staatsbestel"],
+      "zoekbegrippen": ["kabinet","regering","parlement"],
+      "direct": ["overheid","grondwet","rechterlijke-macht","politieke-macht"],
+      "aanvullend": ["democratie","rijksoverheid"]
+    },
+    {
+      "id": "stikstof",
+      "naam": "Stikstofproblematiek",
+      "href": "natuur.html#7",
+      "categorieen": ["natuur","overheid","economie"],
+      "synoniemen": ["stikstof","stikstofcrisis","stikstofdepositie","stikstofuitstoot"],
+      "zoekbegrippen": ["emissie","depositie"],
+      "direct": ["stikstof-veehouderij","landbouw","natuurwetgeving","biodiversiteit"],
+      "aanvullend": ["natuurgebieden","regelgeving","kanttekeningen"]
+    },
+    {
+      "id": "stikstof-veehouderij",
+      "naam": "Stikstofuitscheiding door veehouderij",
+      "href": "landbouw.html#stikstof",
+      "categorieen": ["natuur"],
+      "synoniemen": ["stikstof veehouderij"],
+      "direct": ["stikstof","landbouw","agrarisch-complex"],
+      "aanvullend": ["biodiversiteit","natuurwetgeving"]
+    },
+    {
+      "id": "stoicisme",
+      "naam": "Stoïcisme",
+      "href": "seculier.html#7",
+      "categorieen": ["filosofie"],
+      "synoniemen": ["stoïcijnse filosofie"],
+      "direct": ["seculier","levensbeschouwing","existentialisme"],
+      "aanvullend": ["normen-en-waarden","nihilisme"]
+    },
+    {
+      "id": "taxonomie",
+      "naam": "Taxonomie",
+      "href": "taxonomie.html",
+      "categorieen": ["biologie","wetenschap"],
+      "synoniemen": ["biologische indeling","classificatie van organismen"],
+      "zoekbegrippen": ["soortnaam","binominale nomenclatuur"],
+      "direct": ["soorten","stamboom","evolutie"],
+      "aanvullend": ["biodiversiteit","homo-sapiens"]
+    },
+    {
+      "id": "uitsterven-mens",
+      "naam": "Uitsterven van de mens",
+      "href": "xtinction.html",
+      "categorieen": ["biologie","natuur","wetenschap"],
+      "synoniemen": ["Xtinction","menselijk uitsterven"],
+      "zoekbegrippen": ["existentiële risico’s","ecologische instorting","kunstmatige intelligentie"],
+      "direct": ["homo-sapiens","evolutie","klimaatbeleid"],
+      "aanvullend": ["biodiversiteit","het-heelal"]
+    },
+    {
+      "id": "van-begin-tot-eind",
+      "naam": "Van begin tot eind",
+      "href": "het-begin-van-alles.html",
+      "categorieen": ["wetenschap","biologie"],
+      "synoniemen": ["het begin van alles"],
+      "direct": ["oerknal","oorsprong-leven","eerste-cellen","soortvorming"],
+      "aanvullend": ["het-heelal","evolutie","mens"]
+    },
+    {
+      "id": "veestapel",
+      "naam": "Veestapel",
+      "href": "landbouw.html#dieren",
+      "categorieen": ["natuur"],
+      "synoniemen": ["landbouwhuisdieren"],
+      "direct": ["landbouw","landbouwbedrijven","stikstof-veehouderij"],
+      "aanvullend": ["agrarisch-complex","stikstof"]
+    },
+    {
+      "id": "verdeeldheid",
+      "naam": "Verdeeldheid",
+      "href": "verdeeldheid.html",
+      "categorieen": ["samenleving","overheid"],
+      "synoniemen": ["maatschappelijke verdeeldheid"],
+      "direct": ["polarisatie","wij-zij-denken","populisme","links-en-rechts"],
+      "aanvullend": ["beeldvorming","solidariteit"]
+    },
+    {
+      "id": "vergrijzing",
+      "naam": "Vergrijzing",
+      "href": "vergrijzing.html",
+      "categorieen": ["demografie","economie","sociaal"],
+      "synoniemen": ["grijze druk"],
+      "zoekbegrippen": ["geboortecijfer","levensverwachting","babyboom"],
+      "direct": ["demografie","bevolking","ouderen","sdo","verzorgingsstaat"],
+      "aanvullend": ["generaties","arbeid","solidariteit"]
+    },
+    {
+      "id": "verzorgingsstaat",
+      "naam": "Verzorgingsstaat",
+      "href": "economie.html#verzorgingsstaat",
+      "categorieen": ["economie","sociaal","demografie"],
+      "synoniemen": ["sociale zekerheid","welvaartsstaat"],
+      "zoekbegrippen": ["AOW","pensioenen","toeslagen","collectieve lasten"],
+      "direct": ["solidariteit","vergrijzing","verschillen-in-inkomen","sociale-ongelijkheid"],
+      "aanvullend": ["economie","overheid","jeugdzorg","arbeid"]
+    },
+    {
+      "id": "vooroordelen",
+      "naam": "Vooroordelen",
+      "href": "vooroordelen.html",
+      "categorieen": ["kritisch-denken","cultuur","samenleving"],
+      "synoniemen": ["vooringenomenheid","stereotypen"],
+      "direct": ["denkfouten","wij-zij-denken","drogredenen","beeldvorming"],
+      "aanvullend": ["integratie","ouderen","kritisch-denken"]
+    },
+    {
+      "id": "vrijmetselarij",
+      "naam": "Vrijmetselarij",
+      "href": "esoterie.html#7",
+      "categorieen": ["filosofie"],
+      "synoniemen": ["vrijmetselaars"],
+      "direct": ["esoterie","levensbeschouwing"],
+      "aanvullend": ["religie","normen-en-waarden"]
+    },
+    {
+      "id": "weefsel",
+      "naam": "Weefsel",
+      "href": "de-mens.html#6",
+      "categorieen": ["biologie"],
+      "synoniemen": ["lichaamsweefsel"],
+      "direct": ["cel","mens","orgaanstelsels"],
+      "aanvullend": ["zenuwstelsel"]
+    },
+    {
+      "id": "welvaart",
+      "naam": "Welvaart",
+      "href": "economie.html#welvaart",
+      "categorieen": ["economie","sociaal","natuur"],
+      "synoniemen": ["brede welvaart"],
+      "zoekbegrippen": ["economische groei","ondernemerschap","koopkracht"],
+      "direct": ["economie","verschillen-in-inkomen","arbeid"],
+      "aanvullend": ["sociale-ongelijkheid","natuurlijk-kapitaal","klimaatbeleid"]
+    },
+    {
+      "id": "westerse-beschaving",
+      "naam": "Westerse beschaving",
+      "href": "cultuur-en-identiteit.html#westerse-beschaving",
+      "categorieen": ["cultuur"],
+      "synoniemen": ["westerse cultuur"],
+      "direct": ["cultuur-en-identiteit","normen-en-waarden","grondwet"],
+      "aanvullend": ["kanttekeningen","christendom"]
+    },
+    {
+      "id": "wetenschap",
+      "naam": "Wetenschap",
+      "href": "wetenschap.html",
+      "categorieen": ["wetenschap","kritisch-denken"],
+      "synoniemen": ["wetenschappelijk onderzoek"],
+      "direct": ["wetenschappelijke-methode","pseudowetenschap","kennis","kritisch-denken","onderzoek"],
+      "aanvullend": ["evolutie","het-heelal","bewustzijn"]
+    },
+    {
+      "id": "wetenschappelijke-methode",
+      "naam": "Wetenschappelijke methode",
+      "href": "wetenschap.html#1",
+      "categorieen": ["wetenschap","kritisch-denken"],
+      "synoniemen": ["onderzoeksmethode"],
+      "zoekbegrippen": ["hypothese","toetsbaarheid","peer review"],
+      "direct": ["wetenschap","pseudowetenschap","kritisch-denken","onderzoek"],
+      "aanvullend": ["drogredenen","evolutie","mediawijsheid"]
+    },
+    {
+      "id": "wij-zij-denken",
+      "naam": "Wij-zij-denken",
+      "href": "verdeeldheid.html#wij-zij-denken",
+      "categorieen": ["samenleving","kritisch-denken","cultuur"],
+      "synoniemen": ["wij versus zij","ingroup-outgroup"],
+      "direct": ["polarisatie","vooroordelen","sociale-cohesie"],
+      "aanvullend": ["integratie","denkfouten"]
+    },
+    {
+      "id": "wonen",
+      "naam": "Wonen en woningtekort",
+      "href": "sociale-samenleving.html#wonen",
+      "categorieen": ["sociaal","demografie","economie"],
+      "synoniemen": ["woningcrisis","wooncrisis","woningnood","huisvesting","wonen"],
+      "zoekbegrippen": ["woningmarkt","betaalbaar wonen","ouderenhuisvesting"],
+      "direct": ["sdo","bevolkingsgroei","sociale-ongelijkheid","ouderen","migratie"],
+      "aanvullend": ["generaties","kanttekeningen"]
+    },
+    {
+      "id": "zenuwstelsel",
+      "naam": "Zenuwstelsel",
+      "href": "zenuwstelsel.html",
+      "categorieen": ["biologie","gezondheid"],
+      "synoniemen": ["centraal zenuwstelsel","perifeer zenuwstelsel"],
+      "zoekbegrippen": ["ruggenmerg","zenuwcellen","neuronen"],
+      "direct": ["hersenen","orgaanstelsels","bewustzijn","hersenziekten"],
+      "aanvullend": ["mens","multiple-sclerose","als"]
+    },
+    {
+      "id": "zonnestelsel",
+      "naam": "Zonnestelsel",
+      "href": "het-heelal.html#3",
+      "categorieen": ["wetenschap"],
+      "synoniemen": ["planetenstelsel"],
+      "zoekbegrippen": ["planeten","afstanden tot de zon"],
+      "direct": ["het-heelal","oerknal"],
+      "aanvullend": ["uitsterven-mens","wetenschap"]
+    }
+  ]
+}
