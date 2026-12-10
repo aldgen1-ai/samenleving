@@ -4,10 +4,10 @@
 
 <head>
 	<meta charset="utf-8">
-	<title>Samenleving | Trefwoordenregister</title>
+	<title>Samenleving | Zoeken</title>
 
 	<!-- mobile responsive meta -->
-	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
 	<meta name="description" content="Zoek op Samenleving naar artikelen over onder meer de Nederlandse samenleving, kritisch denken, levensbeschouwing en wetenschap.">
 	<meta name="author" content="A.B. Cortaen">
 
@@ -25,59 +25,15 @@
 	<link rel="shortcut icon" href="assets/images/favicon.png" type="image/x-icon">
 	<link rel="icon" href="assets/images/favicon.png" type="image/x-icon">
 
-	<style>
-		body {
-			color: var(--bs-body-color);
-			background-color: var(--bs-body-bg);
-		}
-		main p, main h1, main h2, main h3, main h4, footer p {
-			color: inherit;
-		}
-		main a, main a:hover, main a:focus {
-			text-decoration: underline;
-			text-underline-offset: .15em;
-		}
-		main a:not(.list-group-item) {
-			color: var(--bs-link-color);
-		}
-		main a:not(.list-group-item):hover {
-			color: var(--bs-link-hover-color);
-		}
-		:is(a, button, input, select, [tabindex]):focus-visible,
-		#resultaatvenster h3:focus {
-			outline: 3px solid currentColor;
-			outline-offset: 3px;
-		}
-		#hoofdinhoud, #resultaatvenster h3 {
-			scroll-margin-top: 7rem;
-		}
-		.trefwoordenlijst {
-			max-height: min(58vh, 30rem);
-			overflow-y: auto;
-			padding: .25rem;
-			scroll-padding-block: .25rem;
-		}
-		.trefwoordenlijst .list-group-item {
-			font-size: 1.125rem;
-			overflow-wrap: anywhere;
-		}
-		.trefwoordenlijst .list-group-item:focus-visible {
-			outline-offset: -3px;
-		}
-		.trefwoordenlijst [aria-current] {
-			font-weight: 700;
-		}
-	</style>
 </head>
 
 <body>
-	<a class="visually-hidden-focusable d-inline-block p-2" href="#hoofdinhoud">Direct naar het trefwoordenregister</a>
 
 	<!-- Navigatie -->
-	<header class="sticky-top bg-body border-bottom border-default">
+	<header class="sticky-top bg-white border-bottom border-default">
 		<div class="container">
 
-			<nav class="navbar navbar-expand-lg bg-body-tertiary">
+			<nav class="navbar navbar-expand-lg navbar-light bg-light">
 
 				<!-- Sitenaam -->
 				<a class="navbar-brand" href="index.html">
@@ -91,56 +47,622 @@
 	</header>
 	<!-- /Navigatie -->
 
-	<main id="hoofdinhoud" class="mt-4 mb-5" tabindex="-1">
+	<main class="mt-5">
 		<div class="container">
-			<h1 class="h2 mb-3">Trefwoordenregister</h1>
-			<p>Zoek een onderwerp of kies een thema. Selecteer een trefwoord om de bijbehorende pagina en verwante onderwerpen te zien.</p>
+			<div class="row">
+				<aside class="col-lg-3 order-1 order-lg-1">
 
-			<div class="row gy-4">
-				<div class="col-lg-4">
-					<section aria-labelledby="trefwoorden-kop">
-						<h2 id="trefwoorden-kop" class="h4">Trefwoorden</h2>
+					<!-- Trefwoorden -->
+					<div class="widget">
+						<p class="widget-title"><span><strong>Trefwoorden</strong></span></p>
 
-						<div role="search" aria-label="Zoeken in het trefwoordenregister">
-							<label class="form-label fw-semibold" for="trefwoord-zoekveld">Zoek op trefwoord</label>
-							<input class="form-control mb-3" type="search" id="trefwoord-zoekveld" disabled>
+						<table id="kennisorganisaties" class="display" style="width:100%">
+							<thead>
+								<tr>
+									<th></th>
+								</tr>
+							</thead>
 
-							<label class="form-label fw-semibold" for="trefwoord-categorie">Thema</label>
-							<select class="form-select" id="trefwoord-categorie" disabled>
-								<option value="">Alle thema’s</option>
-							</select>
+							<tbody>
+
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="denkfouten">denkfouten</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="drogredenen">drogredenen</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="vooroordelen">vooroordelen</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="nepnieuws">nepnieuws</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="desinformatie">desinformatie</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="kritisch-denken">kritisch denken</a>
+									</td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="taxonomie">taxonomie</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="hersenziekten">hersenziekten</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="bewustzijn">bewustzijn</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="sdo">sdo</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="stoicisme">stoïcisme</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="kennis">kennisinfrastructuur</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="nihilisme">nihilisme</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="naturalisme">naturalisme</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="humanisme">humanisme</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="dominant">dominant</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="migratie">migratie</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="religie">religie</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="evolutie">evolutie</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="biodiversiteit">biodiversiteit</a>
+									</td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="overheid">overheid</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="grondwet">grondwet</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="gen">gen</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="dna">dna</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="bevolking">bevolking</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="media">media</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="natuur">natuur</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="landbouw">landbouw</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="wetenschap">wetenschap</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="mens">mens</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord"
+											data-target="levensbeschouwing">levensbeschouwing</a></td>
+								</tr>
+								<tr>
+									<td><a href="#" class="trefwoord" data-target="organisaties">organisaties</a></td>
+								</tr>
+
+							</tbody>
+						</table>
+					</div>
+
+				</aside>
+
+				<div class="col-lg-8 order-2 order-lg-2 mb-5 mb-lg-0">
+					<article class="row">
+						<div class="col-12 mx-auto">
+							<h1 class="h2 mb-4">Resultaten</h1>
+							<div id="resultaatvenster" class="border border-white rounded p-3 mb-3"
+								style="display:none;">
+							</div>
 						</div>
-						<p class="mt-3 mb-2" id="zoekstatus" role="status"></p>
-						<ul class="list-group trefwoordenlijst" id="trefwoordenlijst" aria-label="Gevonden trefwoorden" hidden></ul>
-						<noscript>
-							<p class="mt-3">Schakel JavaScript in om het trefwoordenregister te gebruiken. Op de <a href="index.html">startpagina</a> vind je de thema’s van de website.</p>
-						</noscript>
-					</section>
+					</article>
+
+					<div id="levensbeschouwing" class="resultaat-bron" style="display:none;">
+						<p><a href="levensbeschouwing.html"><strong>Levensbeschouwing</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="religie.html">Religie</a></li>
+							<li><a href="religie.html#2">De oorsprong van religie</a></li>
+							<li><a href="religie.html#4">Welke religies zijn er?</a></li>
+							<li><a href="christendom.html">Christendom</a></li>
+						</ul>
+					</div>
+
+					<div id="mens" class="resultaat-bron" style="display:none;">
+						<p><a href="de-mens.html"><strong>De mens</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="de-mens.html#1">Samenstelling</a>
+							</li>
+							<li><a href="de-mens.html#2">Leven</a>
+							</li>
+							<li><a href="de-mens.html#3">Organisme</a>
+							</li>
+							<li><a href="de-mens.html#4">Orgaanstelsel</a>
+							</li>
+							<li><a href="de-mens.html#5">Orgaan</a>
+							</li>
+							<li><a href="de-mens.html#6">Weefsel</a>
+							</li>
+							<li><a href="de-mens.html#7">Cel</a>
+							</li>
+						</ul>
+					</div>
+
+					<div id="wetenschap" class="resultaat-bron" style="display:none;">
+						<p><a href="wetenschap.html"><strong>Wetenschap</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="wetenschap.html#1">Wat is wetenschap?</a>
+							</li>
+							<li><a href="wetenschap.html#2">Wat is pseudowetenschap?</a>
+							</li>
+							<li><a href="het-heelal.html">Astronomie</a>
+							</li>
+							<li><a href="kennisinfrastructuur.html">Kennisinfrastructuur</a>
+							</li>
+							<li><a href="evolutie.html">Evolutie</a>
+							</li>
+							<li><a href="de-mens.html">De mens</a>
+							</li>
+							<li><a href="zenuwstelsel.html">Zenuwstelsel</a>
+							</li>
+							<li><a href="bewustzijn.html">Bewustzijn</a>
+							</li>
+							<li><a href="hersenziekten.html">Hersenziekten</a>
+							</li>
+						</ul>
+					</div>
+
+					<div id="landbouw" class="resultaat-bron" style="display:none;">
+						<p><a href="landbouw.html"><strong>Landbouw</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="landbouw.html#complex">Het agrarisch-industrieel complex</a>
+							</li>
+							<li><a href="landbouw.html#bedrijven">Aantal bedrijven</a>
+							</li>
+							<li><a href="landbouw.html#dieren">Aantal dieren</a>
+							</li>
+							<li><a href="landbouw.html#stikstof">Stikstofuitscheiding veehouderij</a>
+							</li>
+							<li><a href="natuur.html#7">Stikstofproblematiek</a>
+							</li>
+						</ul>
+					</div>
+
+					<div id="media" class="resultaat-bron" style="display:none;">
+						<p><a href="media.html"><strong>Media</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="media.html#1">Publieke omroepen (leden)</a></li>
+							<li><a href="media.html#2">Publieke omroepen (taken)</a></li>
+							<li><a href="media.html#3">Commerciële omroepen</a></li>
+							<li><a href="media.html#4">Platforms</a></li>
+							<li><a href="media.html#5">Opiniebladen</a></li>
+							<li><a href="media.html#6">Dagbladen</a></li>
+						</ul>
+					</div>
+
+					<div id="natuur" class="resultaat-bron" style="display:none;">
+						<p><a href="natuur.html"><strong>Natuur</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="natuur.html#1">Bodemgebruik</a>
+							</li>
+							<li><a href="natuur.html#2">Natuurlijk kapitaal</a>
+							</li>
+							<li><a href="natuur.html#3">Wetten</a>
+							</li>
+							<li><a href="natuur.html#4">Natuurgebieden</a>
+							</li>
+							<li><a href="natuur.html#5">Natuurbeheer</a>
+							</li>
+							<li><a href="natuur.html#6">Biodiversiteit</a>
+							</li>
+							<li><a href="natuur.html#7">Stikstofproblematiek</a>
+							</li>
+							<li><a href="natuur.html#5a">Natuurorganisaties</a>
+							</li>
+							<li><a href="natuur.html#5a">NDFF Database</a>
+							</li>
+						</ul>
+					</div>
+
+					<div id="bevolking" class="resultaat-bron" style="display:none;">
+						<p><a href="bevolking.html"><strong>Bevolking</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="de-mens.html#1">Samenstelling</a>
+							</li>
+							<li><a href="levensbeschouwing.html">Levensbeschouwing</a>
+							</li>
+							<li><a href="vergrijzing.html">Vergrijzing</a>
+							</li>
+							<li><a href="migratie.html">Migratie</a>
+							</li>
+							<li><a href="ouderen.html">Ouderen</a>
+							</li>
+							<li><a href="jongeren.html">Jongeren</a>
+							</li>
+						</ul>
+					</div>
+
+					<div id="dna" class="resultaat-bron" style="display:none;">
+						<p><a href="cel.html#dna"><strong>DNA</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="cel.html#cel">Cel</a></li>
+							<li><a href="cel.html#chromosoom">Chromosoom</a></li>
+							<li><a href="cel.html#gen">Gen</a></li>
+						</ul>
+					</div>
+
+					<div id="organisaties" class="resultaat-bron" style="display:none;">
+						<p><a href="organisaties.html"><strong>Organisaties</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="kennisinfrastructuur.html">Kennisinfrastructuur</a></li>
+						</ul>
+					</div>
+
+					<div id="gen" class="resultaat-bron" style="display:none;">
+						<p><a href="cel.html#gen"><strong>Gen</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="cel.html#cel">Cel</a></li>
+							<li><a href="cel.html#chromosoom">Chromosoom</a></li>
+							<li><a href="cel.html#dna">DNA</a></li>
+							<li><a href="dominant-en-recessief.html">Dominant</a></li>
+						</ul>
+					</div>
+
+					<div id="overheid" class="resultaat-bron" style="display:none;">
+						<p><a href="overheid.html"><strong>Overheid</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="overheid.html#1">Staatsinrichting</a></li>
+						</ul>
+					</div>
+
+					<div id="biodiversiteit" class="resultaat-bron" style="display:none;">
+						<p><a href="natuur.html#6"><strong>Biodiversiteit</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="natuur.html">Natuur</a></li>
+							<li><a href="natuur.html#4">Natuurgebieden</a></li>
+							<li><a href="natuur.html#5">Natuurbeheer</a></li>
+							<li><a href="natuur.html#7">Stikstofproblematiek</a></li>
+						</ul>
+					</div>
+
+					<div id="vergrijzing" class="resultaat-bron" style="display:none;">
+						<p><a href="vergrijzing.html"><strong>vergrijzing</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="bevolking.html">Bevolking</a></li>
+						</ul>
+					</div>
+
+					<div id="evolutie" class="resultaat-bron" style="display:none;">
+						<p><a href="evolutie.html"><strong>Evolutie</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="het-begin-van-alles.html#4">Het ontstaan der soorten</a></li>
+							<li><a href="soorten.html">Soorten</a></li>
+							<li><a href="taxonomie.html">Taxonomie</a></li>
+						</ul>
+					</div>
+
+					<div id="religie" class="resultaat-bron" style="display:none;">
+						<p><a href="religie.html"><strong>religie</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="religie.html#2">De oorsprong van religie</a></li>
+							<li><a href="religie.html#4">Welke religies zijn er?</a></li>
+							<li><a href="christendom.html">Christendom</a></li>
+							<li><a href="levensbeschouwing.html">Levensbeschouwing</a></li>
+						</ul>
+					</div>
+
+					<div id="migratie" class="resultaat-bron" style="display:none;">
+						<p><a href="migratie.html"><strong>migratie</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="bevolking.html">Bevolking</a></li>
+						</ul>
+					</div>
+
+					<div id="dominant" class="resultaat-bron" style="display:none;">
+						<p><a href="dominant-en-recessief.html"><strong>Dominant</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="dominant-en-recessief.html">Recessief</a></li>
+							<li><a href="cel.html#gen">Gen</a></li>
+						</ul>
+					</div>
+
+					<div id="humanisme" class="resultaat-bron" style="display:none;">
+						<p><a href="seculier.html#2"><strong>humanisme</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="seculier.html">Seculier</a></li>
+							<li><a href="levensbeschouwing.html">Levensbeschouwing</a></li>
+						</ul>
+					</div>
+
+					<div id="naturalisme" class="resultaat-bron" style="display:none;">
+						<p><a href="seculier.html#3"><strong>naturalisme</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="dominant-en-recessief.html">Recessief</a></li>
+							<li><a href="cel.html#gen">Gen</a></li>
+						</ul>
+					</div>
+
+					<div id="nihilisme" class="resultaat-bron" style="display:none;">
+						<p><a href="seculier.html#8"><strong>nihilisme</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="dominant-en-recessief.html">Recessief</a></li>
+							<li><a href="cel.html#gen">Gen</a></li>
+						</ul>
+					</div>
+
+					<div id="stoicisme" class="resultaat-bron" style="display:none;">
+						<p><a href="seculier.html#7"><strong>stoïcisme</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="dominant-en-recessief.html">Recessief</a></li>
+							<li><a href="cel.html#gen">Gen</a></li>
+						</ul>
+					</div>
+
+					<div id="kennis" class="resultaat-bron" style="display:none;">
+						<p><a href="kennisinfrastructuur.html"><strong>Kennisinfrastructuur</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="organisaties.html">Organisaties</a></li>
+						</ul>
+					</div>
+
+					<div id="hersenziekten" class="resultaat-bron" style="display:none;">
+						<p><a href="hersenziekten.html"><strong>Hersenziekten</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="adca.html">ADCA</a></li>
+							<li><a href="parkinson.html">Parkinson</a></li>
+							<li><a href="alzheimer.html">Alzheimer</a></li>
+							<li><a href="multiple-sclerose.html">Multiple sclerose</a></li>
+							<li><a href="als.html">ALS</a></li>
+						</ul>
+					</div>
+
+					<div id="sdo" class="resultaat-bron" style="display:none;">
+						<p><a href="sdo-2050.html"><strong>SDO 2050</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="bevolking.html">Bevolking</a></li>
+							<li><a href="migratie.html">Migratie</a></li>
+						</ul>
+					</div>
+
+					<div id="bewustzijn" class="resultaat-bron" style="display:none;">
+						<p><a href="bewustzijn.html"><strong>Bewustzijn</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="wetenschap.html">Wetenschap</a></li>
+						</ul>
+					</div>
+
+					<div id="taxonomie" class="resultaat-bron" style="display:none;">
+						<p><a href="taxonomie.html"><strong>Taxonomie</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="soorten.html">Soorten</a></li>
+						</ul>
+					</div>
+
+
+					<div id="kritisch-denken" class="resultaat-bron" style="display:none;">
+						<p><a href="kritisch-denken.html"><strong>kritisch denken</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="kritisch-denken.html#3">Valkuilen</a></li>
+							<li><a href="denkfouten.html">Denkfouten</a></li>
+							<li><a href="drogredenen.html">Drogredenen</a></li>
+							<li><a href="vooroordelen.html">Vooroordelen</a></li>
+							<li><a href="nepnieuws.html">Nepnieuws</a></li>
+							<li><a href="desinformatie.html">Desinformatie</a></li>
+							<li><a href="pseudowetenschap.html">Pseudowetenschap</a></li>
+						</ul>
+					</div>
+
+					<div id="denkfouten" class="resultaat-bron" style="display:none;">
+						<p><a href="denkfouten.html"><strong>Denkfouten</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="kritisch-denken.html">Kritisch denken</a></li>
+							<li><a href="drogredenen.html">Drogredenen</a></li>
+							<li><a href="vooroordelen.html">Vooroordelen</a></li>
+							<li><a href="nepnieuws.html">Nepnieuws</a></li>
+							<li><a href="desinformatie.html">Desinformatie</a></li>
+							<li><a href="pseudowetenschap.html">Pseudowetenschap</a></li>
+						</ul>
+					</div>
+
+					<div id="drogredenen" style="display:none;" class="resultaat-bron">
+						<p><a href="drogredenen.html"><strong>Drogredenen</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="kritisch-denken.html">Kritisch denken</a></li>
+							<li><a href="denkfouten.html">Denkfouten</a></li>
+							<li><a href="vooroordelen.html">Vooroordelen</a></li>
+							<li><a href="nepnieuws.html">Nepnieuws</a></li>
+							<li><a href="desinformatie.html">Desinformatie</a></li>
+							<li><a href="pseudowetenschap.html">Pseudowetenschap</a></li>
+						</ul>
+					</div>
+
+					<div id="vooroordelen" style="display:none;" class="resultaat border border-white rounded p-3 mb-3">
+						<p><a href="vooroordelen.html"><strong>vooroordelen</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="kritisch-denken.html">Kritisch denken</a></li>
+							<li><a href="denkfouten.html">Denkfouten</a></li>
+							<li><a href="nepnieuws.html">Nepnieuws</a></li>
+							<li><a href="desinformatie.html">Desinformatie</a></li>
+							<li><a href="pseudowetenschap.html">Pseudowetenschap</a></li>
+						</ul>
+					</div>
+
+					<div id="pseudowetenschap" style="display:none;">						<p><a href="pseudowetenschap.html"><strong>Pseudowetenschap</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="kritisch-denken.html">Kritisch denken</a></li>
+							<li><a href="denkfouten.html">Denkfouten</a></li>
+							<li><a href="nepnieuws.html">Nepnieuws</a></li>
+							<li><a href="desinformatie.html">Desinformatie</a></li>
+						</ul>
+					</div>
+
+					<div id="nepnieuws" style="display:none;" class="resultaat border border-white rounded p-3 mb-3">
+						<p><a href="nepnieuws.html"><strong>Nepnieuws</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="kritisch-denken.html">Kritisch denken</a></li>
+							<li><a href="denkfouten.html">Denkfouten</a></li>
+							<li><a href="desinformatie.html">Desinformatie</a></li>
+							<li><a href="pseudowetenschap.html">Pseudowetenschap</a></li>
+						</ul>
+					</div>
+
+					<div id="desinformatie" style="display:none;"
+						class="resultaat border border-white rounded p-3 mb-3">
+						<p><a href="desinformatie.html"><strong>Desinformatie</strong></a></p>
+						<hr class="themed-hr">
+						<p>Gerelateerd:</p>
+						<ul style="font-size: 20px;">
+							<li><a href="kritisch-denken.html">Kritisch denken</a></li>
+							<li><a href="denkfouten.html">Denkfouten</a></li>
+							<li><a href="nepnieuws.html">Nepnieuws</a></li>
+							<li><a href="pseudowetenschap.html">Pseudowetenschap</a></li>
+						</ul>
+					</div>
+
 				</div>
 
-				<div class="col-lg-8">
-					<section aria-labelledby="resultaten-kop">
-						<h2 id="resultaten-kop" class="h4">Resultaten</h2>
-						<p id="resultaat-hint">Kies een trefwoord uit de lijst.</p>
-						<div id="resultaatvenster" class="border rounded p-3 p-sm-4" hidden></div>
-					</section>
-				</div>
-			</div>
-		</div>
+			</div><!-- row -->
+		</div><!-- container -->
 	</main>
 
 	<footer class="text-center py-3 border-top">
 		<p>&copy; 2026 - samenleving</p>
 	</footer>
 
-	<a href="#" aria-label="Terug naar boven" class="back-to-top d-flex align-items-center justify-content-center">&#8593;</a>
+	<a href="#" class="back-to-top d-flex align-items-center justify-content-center">&#8593;</a>
 
 	<!-- JS Plugins -->
+	<script src="assets/plugins/jQuery/jquery.min.js"></script>
+	<script src="https://cdn.datatables.net/2.3.4/js/dataTables.min.js"></script>
+
+	<script>
+		document.addEventListener('DOMContentLoaded', function () {
+
+			new DataTable('#kennisorganisaties', {
+				paging: false,
+				searching: true,
+				info: false,
+				ordering: true,
+				order: [[0, 'asc']],
+				lengthChange: false,
+				language: {
+					search: 'Zoeken:',
+					zeroRecords: 'Geen organisatie gevonden'
+				}
+			});
+
+			document.addEventListener('click', function (e) {
+				var link = e.target.closest('.trefwoord');
+				if (!link) return;
+
+				e.preventDefault();
+
+				var doel = link.getAttribute('data-target');
+				var bron = document.getElementById(doel);
+				var venster = document.getElementById('resultaatvenster');
+
+				if (!bron || !venster) return;
+
+				// Kopieer de inhoud van het bronblok naar het vaste venster
+				venster.innerHTML = bron.innerHTML;
+				venster.style.display = 'block';
+
+			});
+
+		});
+	</script>
+
 	<script src="assets/plugins/bootstrap/bootstrap.min.js" async></script>
 
 	<!-- Main Script -->
 	<script src="assets/js/script.js"></script>
-	<script src="assets/js/trefwoorden.js" defer></script>
 
 	<!-- Default Statcounter code for Wandelfoto's
   http://wandelfotos.eu -->
