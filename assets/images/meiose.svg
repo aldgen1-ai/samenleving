@@ -1,0 +1,33 @@
+<svg font-family="system-ui, sans-serif" font-weight="400" fill="currentColor" style="color:#0d0d0d" viewBox="0 0 340 375" width="340" xmlns="http://www.w3.org/2000/svg" height="375">
+  <defs>
+    <marker id="ma" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6Z" fill="currentColor" />
+    </marker>
+  </defs>
+  <circle cx="170" cy="58" r="37" fill="none" stroke="currentColor" stroke-opacity=".55" />
+  <path d="M149 38 L165 77 M165 38 L149 77" stroke="#528bd5" stroke-width="6" stroke-linecap="round" />
+  <path d="M175 38 L191 77 M191 38 L175 77" stroke="#c16a9a" stroke-width="6" stroke-linecap="round" />
+  <text x="170" y="12" text-anchor="middle" font-size="12" fill="currentColor">Uitgangscel na DNA-replicatie</text>
+  <path d="M170 98 V120 L85 152 M170 120 L255 152" stroke="currentColor" fill="none" marker-end="url(#ma)" />
+  <text x="170" y="140" fill="currentColor" font-size="12" text-anchor="middle">Meiose I</text>
+  <circle cx="85" cy="190" r="34" fill="none" stroke="currentColor" stroke-opacity=".55" />
+  <path d="M75 169 L95 211 M95 169 L75 211" stroke="#528bd5" stroke-width="6" stroke-linecap="round" />
+  <path d="M85 226 V247 L43 278 M85 247 L127 278" fill="none" stroke="currentColor" marker-end="url(#ma)" />
+  <circle cx="255" cy="190" r="34" fill="none" stroke="currentColor" stroke-opacity=".55" />
+  <path d="M245 169 L265 211 M265 169 L245 211" stroke="#c16a9a" stroke-width="6" stroke-linecap="round" />
+  <path d="M255 226 V247 L213 278 M255 247 L297 278" fill="none" stroke="currentColor" marker-end="url(#ma)" />
+  <text x="170" y="250" text-anchor="middle" fill="currentColor" font-size="12">Meiose II</text>
+  <circle cx="43" cy="310" r="29" fill="none" stroke="currentColor" stroke-opacity=".55" />
+  <path d="M38 293 L48 327" stroke="#528bd5" stroke-width="6" stroke-linecap="round" />
+  <text x="43" y="353" text-anchor="middle" font-size="11" fill="currentColor">23 chr.</text>
+  <circle cx="127" cy="310" r="29" fill="none" stroke="currentColor" stroke-opacity=".55" />
+  <path d="M122 293 L132 327" stroke="#528bd5" stroke-width="6" stroke-linecap="round" />
+  <text x="127" y="353" text-anchor="middle" font-size="11" fill="currentColor">23 chr.</text>
+  <circle cx="213" cy="310" r="29" fill="none" stroke="currentColor" stroke-opacity=".55" />
+  <path d="M208 293 L218 327" stroke="#c16a9a" stroke-width="6" stroke-linecap="round" />
+  <text x="213" y="353" text-anchor="middle" font-size="11" fill="currentColor">23 chr.</text>
+  <circle cx="297" cy="310" r="29" fill="none" stroke="currentColor" stroke-opacity=".55" />
+  <path d="M292 293 L302 327" stroke="#c16a9a" stroke-width="6" stroke-linecap="round" />
+  <text x="297" y="353" text-anchor="middle" font-size="11" fill="currentColor">23 chr.</text>
+  <text x="170" y="373" fill="currentColor" font-size="12" text-anchor="middle">Vier haploïde cellen</text>
+</svg>

@@ -1,468 +1,702 @@
 <!DOCTYPE html>
-
 <html lang="nl">
 
 <head>
-	<meta charset="utf-8">
-	<title>Samenleving | Erfelijkheid</title>
+    <meta charset="utf-8">
+    <title>Samenleving | Erfelijkheid</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Leer hoe genen en chromosomen worden doorgegeven, hoe meiose werkt en wat DNA-mutaties kunnen betekenen. Met een kruisingsschema en zes oefenvragen.">
+    <meta name="author" content="A.B. Cortaen">
 
-	<!-- mobile responsive meta -->
-	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
-	<meta name="description"
-		content="Uitleg over erfelijkheid, dominante en recessieve allelen, chromosomen, meiose en mutaties, met een samenvatting van de belangrijkste begrippen.">
-	<meta name="author" content="A.B. Cortaen">
+    <link rel="stylesheet" href="assets/plugins/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css?family=Montserrat:600%7cOpen&#43;Sans&amp;display=swap" media="screen">
+    <link rel="canonical" href="https://aldgen.nl/erfelijkheid.html">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" href="assets/images/favicon.png" type="image/png">
 
-	<!-- plugins -->
-	<link rel="stylesheet" href="assets/plugins/bootstrap/bootstrap.min.css">
-	<link rel="stylesheet"
-		href="https://fonts.googleapis.com/css?family=Montserrat:600%7cOpen&#43;Sans&amp;display=swap" media="screen">
+    <script>
+        {
+            const donker = window.matchMedia('(prefers-color-scheme: dark)');
+            const werkThemaBij = () => {
+                document.documentElement.dataset.bsTheme = donker.matches ? 'dark' : 'light';
+            };
+            werkThemaBij();
+            donker.addEventListener('change', werkThemaBij);
+        }
+    </script>
+    <style>
+        /* De gedeelde stylesheet gebruikt vaste kleuren voor deze onderdelen. */
+        [data-bs-theme="dark"] body,
+        [data-bs-theme="dark"] :is(p, h1, h2, h3, .widget-list li a) {
+            color: var(--bs-body-color);
+        }
 
-	<link rel="canonical" href="https://aldgen.nl/erfelijkheid.html">
+        [data-bs-theme="dark"] :is(body, .widget, .widget-title span) {
+            background-color: var(--bs-body-bg);
+        }
 
-	<!-- Main Stylesheet -->
-	<link rel="stylesheet" href="assets/css/style.css">
+        [data-bs-theme="dark"] .widget-title::before {
+            background-color: var(--bs-border-color);
+        }
 
-	<!--Favicon-->
-	<link rel="shortcut icon" href="assets/images/favicon.png" type="image/x-icon">
-	<link rel="icon" href="assets/images/favicon.png" type="image/x-icon">
+        [data-bs-theme="dark"] .widget-list li:not(:last-child) {
+            border-color: var(--bs-border-color);
+        }
 
+        [data-bs-theme="dark"] article a:hover {
+            color: var(--bs-link-hover-color);
+        }
+
+        [data-bs-theme="dark"] .btn-outline-secondary {
+            --bs-btn-color: var(--bs-secondary-color);
+            --bs-btn-border-color: var(--bs-secondary-color);
+        }
+
+        article a {
+            text-decoration: underline;
+            text-underline-offset: .15em;
+        }
+
+        :is(a, button, select, input, [tabindex]):focus-visible {
+            outline: 2px solid currentColor;
+            outline-offset: 3px;
+        }
+
+        .erfelijkheid-illustratie {
+            width: min(100%, 32rem);
+            height: auto;
+        }
+    </style>
 </head>
 
 <body>
+    <a class="visually-hidden-focusable d-inline-block px-3 py-2" href="#hoofdartikel">Direct naar het artikel</a>
 
-	<!-- Navigatie -->
-	<header class="sticky-top bg-white border-bottom border-default">
-		<div class="container">
+    <header class="sticky-top bg-body border-bottom">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg bg-body-tertiary" aria-label="Hoofdnavigatie">
+                <a class="navbar-brand" href="index.html">
+                    <img class="bg-white rounded" src="assets/images/samenleving-logo-2.png" alt="Samenleving"
+                        width="225" height="60">
+                </a>
+            </nav>
+        </div>
+    </header>
 
-			<nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <main class="mt-5">
+        <div class="container">
+            <div class="row">
+                <aside class="col-lg-3 order-1 order-lg-1">
+                    <nav class="widget" aria-labelledby="inhoud">
+                        <p class="widget-title" id="inhoud"><span><strong>Inhoud</strong></span></p>
+                        <ul class="list-unstyled widget-list">
+                            <li><a href="#eigenschappen" class="d-flex">Doorgifte van eigenschappen</a></li>
+                            <li><a href="#dominante-en-recessieve-allelen" class="d-flex">Dominante en recessieve
+                                    allelen</a></li>
+                            <li><a href="#chromosomen" class="d-flex">Chromosomen van vader en moeder</a></li>
+                            <li><a href="#meiose" class="d-flex">Meiose en geslachtscellen</a></li>
+                            <li><a href="#mutaties" class="d-flex">Genetische mutaties</a></li>
+                            <li><a href="#sca3" class="d-flex">Praktijkvoorbeeld ADCA en SCA3</a></li>
+                            <li><a href="#samenvatting" class="d-flex">Samenvatting</a></li>
+                        </ul>
+                    </nav>
+                </aside>
 
-				<!-- Sitenaam -->
-				<a class="navbar-brand" href="index.html">
-					<img src="assets/images/samenleving-logo-2.png" alt="Samenleving" height="60">
-				</a>
+                <article class="col-lg-8 order-2 order-lg-2 mb-5 mb-lg-0" id="hoofdartikel" tabindex="-1"
+                    aria-labelledby="paginatitel">
+                    <header class="row mb-4">
+                        <div class="col-12 mx-auto">
+                            <h1 class="h2" id="paginatitel">Erfelijkheid</h1>
+                        </div>
+                    </header>
 
-			</nav>
+                    <section class="card border-secondary w-100 mb-4" id="eigenschappen">
+                        <div class="card-header">
+                            <h2 class="h3 mb-0">Wat is erfelijkheid?</h2>
+                        </div>
+                        <div class="card-body">
+                            <p id="wat-is-erfelijkheid">Erfelijkheid is het doorgeven van genetische informatie van
+                                biologische ouders aan hun kinderen. Die informatie ligt vast in het DNA. Een gen is een
+                                stukje DNA met informatie die een cel kan gebruiken, bijvoorbeeld om een eiwit te maken.
+                            </p>
+                        </div>
+                    </section>
 
-		</div>
+                    <section class="card border-secondary w-100 mb-4" id="eigenschappen">
+                        <div class="card-header">
+                            <h2 class="h3 mb-0">Doorgifte van eigenschappen</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>De meeste menselijke lichaamscellen met een celkern hebben <strong>46
+                                    chromosomen</strong>, verdeeld over 23 paren. Van elk paar komt één chromosoom uit
+                                de eicel en één uit de zaadcel. Samen dragen deze chromosomen ongeveer 20.000 genen die
+                                de informatie voor een eiwit bevatten.</p>
 
-	</header>
-	<!-- /Navigatie -->
+                            <figure class="figure d-block text-center my-4">
+                                <img class="figure-img img-fluid erfelijkheid-illustratie rounded"
+                                    src="assets/images/overdracht-chromosomen.svg" width="340" height="240"
+                                    alt="Een zaadcel met 23 chromosomen en een eicel met 23 chromosomen vormen samen een bevruchte eicel met 46 chromosomen.">
+                                <figcaption class="figure-caption">Overdracht van chromosomen bij de bevruchting. Schema
+                                    uit de ChatGPT-conversatie ‘Deel 4 – Erfelijkheid’.</figcaption>
+                            </figure>
 
-	<main class="mt-5">
-		<div class="container">
-			<div class="row">
-				<aside class="col-lg-3 order-1 order-lg-1" aria-labelledby="inhoud">
-					<!-- categories -->
-					<div class="widget">
-						<p id="inhoud" class="widget-title"><span><strong>Inhoud</strong></span></p>
-						<ul class="list-unstyled widget-list">
-							<li><a href="#wat-is-erfelijkheid" class="d-flex">Wat is erfelijkheid?</a></li>
-							<li><a href="#eigenschappen" class="d-flex">Hoe worden eigenschappen doorgegeven?</a></li>
-							<li><a href="#dominante-en-recessieve-allelen" class="d-flex">Dominante en recessieve
-									allelen</a></li>
-							<li><a href="#chromosomen" class="d-flex">Chromosomen van vader en moeder</a></li>
-							<li><a href="#meiose" class="d-flex">Meiose en geslachtscellen</a></li>
-							<li><a href="#mutaties" class="d-flex">Wat is een genetische mutatie?</a></li>
-							<li><a href="#sca3" class="d-flex">Praktijkvoorbeeld SCA3</a></li>
-							<li><a href="#samenvatting" class="d-flex">Samenvatting van de belangrijkste begrippen</a>
-							</li>
-							<li><a href="erfelijke-ziekten.html" class="d-flex">Erfelijke ziekten</a></li>
-						</ul>
-					</div>
-				</aside>
+                            <h3 class="h4 mt-4">Genen en allelen</h3>
+                            <p>Van de meeste genen op de gewone chromosomen heb je twee exemplaren, één van elke
+                                biologische ouder. Een <strong>allel</strong> is een variant van een gen. Er kunnen
+                                binnen de bevolking tientallen of honderden varianten van een gen bestaan. Op een gewone
+                                chromosoomlocatie heb je er zelf meestal twee. Met twee gelijke allelen ben je voor die
+                                plek <strong>homozygoot</strong>. Met twee verschillende allelen ben je
+                                <strong>heterozygoot</strong>.</p>
 
-				<div class="col-lg-8 order-2 order-lg-2 mb-5 mb-lg-0">
-
-					<article class="row mb-4">
-						<div class="col-12 mx-auto">
-							<h1 class="h2">Erfelijkheid</h1>
-						</div>
-					</article>
-
-					<div class="card border-secondary w-100 mb-4">
-						<div class="card-body">
-							<h2 class="h4 card-title mb-3" id="wat-is-erfelijkheid">Wat is erfelijkheid?</h2>
+                            <h3 class="h4 mt-4">Genotype en fenotype</h3>
 							<p class="card-text">
-								Erfelijkheid is het doorgeven van genetische informatie van biologische ouders aan
-								hun
-								kinderen. Die informatie ligt vast in het <strong>DNA</strong>. Een
-								<strong>gen</strong>
-								is een stuk DNA met informatie die een cel kan gebruiken, bijvoorbeeld om een eiwit
-								te maken. Eiwitten helpen bij de opbouw en werking van het lichaam.
+								In de genetica wordt onderscheid gemaakt tussen twee belangrijke begrippen.
 							</p>
-							<p class="card-text">
-								De een erft bijvoorbeeld een andere bloedgroep dan de ander. Bij veel eigenschappen
-								spelen genen én de omgeving een rol. Zo hangt je uiteindelijke lengte onder meer af
-								van de genen die je hebt geërfd en van je voeding tijdens de groei.
-							</p>
-
-							<hr class="themed-hr">
-
-							<h2 class="h4 card-title mb-3" id="eigenschappen">Hoe worden eigenschappen doorgegeven?</h2>
-							<p class="card-text">
-								In de meeste menselijke lichaamscellen zitten 46 chromosomen. Ze vormen 23 paren.
-								Van elk paar komt één chromosoom uit de eicel en één uit de zaadcel.
-								Samen dragen die chromosomen ongeveer 20.000 genen die informatie bevatten voor
-								de aanmaak van eiwitten.
-							</p>
-							<figure class="figure d-block text-center my-3">
-								<img src="assets/images/overdracht-chromosomen.svg" class="figure-img img-fluid w-100"
-									width="340" height="240" style="max-width: 340px"
-									alt="Een zaadcel en een eicel geven elk 23 chromosomen door. Samen vormen ze een bevruchte eicel met 46 chromosomen.">
-								<figcaption class="figure-caption">Overdracht van chromosomen bij de bevruchting.
-								</figcaption>
-							</figure>
-
-							<h3 class="h5 mt-4">Genen en allelen</h3>
-							<p class="card-text">
-								Op de gewone chromosomen heb je van de meeste genen twee exemplaren, één van elke
-								biologische ouder. Varianten van hetzelfde gen heten <strong>allelen</strong>.
-								Je bent <strong>homozygoot</strong> voor een gen als je twee gelijke allelen hebt
-								en <strong>heterozygoot</strong> als je twee verschillende allelen hebt.
-								In de bevolking kunnen van één gen veel meer dan twee allelen voorkomen.
-							</p>
-							<p class="card-text">
-								Het <strong>genotype</strong> beschrijft welke allelen iemand heeft. Het
-								<strong>fenotype</strong> beschrijft wat je kunt waarnemen of meten, zoals iemands
-								lengte. Voeding en gezondheid tijdens de groei kunnen die lengte ook beïnvloeden.
-							</p>
-
-							<hr class="themed-hr">
-
-							<h2 class="h4 card-title mb-3" id="dominante-en-recessieve-allelen">
-								Dominante en recessieve allelen</h2>
-							<p class="card-text">
-								Gregor Mendel ontdekte met proeven op erwtenplanten hoe sommige eigenschappen
-								overerven. In dit eenvoudige model staat de hoofdletter <strong>A</strong>
-								voor het dominante allel en de kleine letter <strong>a</strong> voor het recessieve
-								allel. Bij <strong>AA</strong> en <strong>Aa</strong> zie je dezelfde dominante
-								eigenschap. De recessieve eigenschap komt tot uiting bij <strong>aa</strong>.
-							</p>
-							<p class="card-text">
-								Als <strong>a</strong> een recessieve aandoening veroorzaakt, is iemand met
-								<strong>Aa</strong> een <strong>drager</strong>. Die persoon kan het allel
-								doorgeven zonder zelf de aandoening te hebben. Dominantie zegt iets over hoe
-								de twee allelen samen tot uiting komen.
-							</p>
-
-							<h3 class="h5 mt-4">Kruisingsschema van Punnett</h3>
-							<p class="card-text">
-								Het schema laat zien welke combinaties een kind kan erven wanneer elke ouder
-								één allel doorgeeft. Elke uitkomst in het schema telt mee voor een kwart van de kans.
-							</p>
-							<div id="punnett-keuzes" hidden>
-								<div class="row g-3 mb-3">
-									<div class="col-sm-6">
-										<label for="genotype-vader" class="form-label">Genotype van de vader</label>
-										<select class="form-select" id="genotype-vader">
-											<option value="AA">AA</option>
-											<option value="Aa" selected>Aa</option>
-											<option value="aa">aa</option>
-										</select>
-									</div>
-									<div class="col-sm-6">
-										<label for="genotype-moeder" class="form-label">Genotype van de moeder</label>
-										<select class="form-select" id="genotype-moeder">
-											<option value="AA">AA</option>
-											<option value="Aa" selected>Aa</option>
-											<option value="aa">aa</option>
-										</select>
-									</div>
-								</div>
-							</div>
-							<table class="table table-bordered align-middle text-center" id="punnett-tabel">
-								<caption class="caption-top">Allelen van de vader in de rijen en van de moeder in de
-									kolommen.</caption>
-								<thead>
-									<tr>
-										<td></td>
-										<th scope="col">A</th>
-										<th scope="col">a</th>
-									</tr>
-								</thead>
-								<tbody>
-									<tr>
-										<th scope="row">A</th>
-										<td>AA</td>
-										<td>Aa</td>
-									</tr>
-									<tr>
-										<th scope="row">a</th>
-										<td>Aa</td>
-										<td>aa</td>
-									</tr>
-								</tbody>
-							</table>
-							<p id="punnett-kansen" class="card-text" role="status" aria-atomic="true">
-								Genotypen per kind: 25% AA, 50% Aa en 25% aa.
-								Fenotypen: 75% dominant en 25% recessief.
-							</p>
-							<p class="card-text">De kansen gelden bij elke nieuwe zwangerschap opnieuw.</p>
-
-							<h3 class="h5 mt-4">Andere vormen van erfelijkheid</h3>
-							<ul>
-								<li><strong>Onvolledige dominantie.</strong> De combinatie van twee allelen geeft een
-									tussenvorm.</li>
-								<li><strong>Codominantie.</strong> Beide allelen komen tot uiting, zoals bij bloedgroep
-									AB.</li>
-								<li><strong>Polygene erfelijkheid.</strong> Meerdere genen dragen bij aan een
-									eigenschap, zoals oogkleur.</li>
-								<li><strong>Geslachtsgebonden erfelijkheid.</strong> Het betrokken gen ligt op een
-									geslachtschromosoom.</li>
-								<li><strong>Mitochondriale erfelijkheid.</strong> Mitochondriaal DNA komt vrijwel altijd
-									via de eicel.</li>
-								<li><strong>Multifactoriële erfelijkheid.</strong> Genen en omgeving spelen samen een
-									rol, zoals bij lichaamslengte.</li>
-							</ul>
-
-							<p style="opacity: 0.7;">
-								<a href="dominant-en-recessief.html"><i>Lees meer over Dominant en recessief</i> →</a>
-							</p>
-
-
-							<hr class="themed-hr">
-
-							<h2 class="h4 card-title mb-3" id="chromosomen">Chromosomen van vader en moeder</h2>
-							<p class="card-text">
-								De 23 paren bestaan doorgaans uit 22 paren gewone chromosomen
-								(<strong>autosomen</strong>) en één paar geslachtschromosomen. XX komt meestal
-								voor bij vrouwen en XY meestal bij mannen. Ook andere combinaties komen voor.
-								Een eicel bevat meestal één X-chromosoom. Een zaadcel bevat meestal één
-								X-chromosoom of één Y-chromosoom.
-							</p>
-							<p class="card-text">
-								Op een <strong>karyogram</strong> zie je de chromosomen gerangschikt in paren.
-								De twee chromosomen van een gewoon paar heten <strong>homologe chromosomen</strong>.
-								Ze dragen doorgaans dezelfde genen op dezelfde plekken, mogelijk in
-								verschillende varianten. Zo'n plek op een chromosoom heet een <strong>locus</strong>.
-							</p>
-
-							<hr class="themed-hr">
-
-							<h2 class="h4 card-title mb-3" id="meiose">Meiose en geslachtscellen</h2>
 							<div class="table-responsive">
 								<table class="table table-bordered align-middle">
-									<caption class="caption-top">Mitose en meiose bij mensen</caption>
 									<thead>
 										<tr>
-											<th scope="col">Kenmerk</th>
-											<th scope="col">Mitose</th>
-											<th scope="col">Meiose</th>
+											<th scope="col">Begrip</th>
+											<th scope="col">Betekenis</th>
 										</tr>
 									</thead>
 									<tbody>
 										<tr>
-											<th scope="row">Functie</th>
-											<td>Groei en herstel</td>
-											<td>Vorming van geslachtscellen</td>
+											<th scope="row">Genotype</th>
+											<td>De genetische samenstelling van een individu</td>
 										</tr>
 										<tr>
-											<th scope="row">Aantal delingen</th>
-											<td>1</td>
-											<td>2</td>
+											<th scope="row">Fenotype</th>
+											<td>De waarneembare of meetbare eigenschappen van een individu</td>
 										</tr>
 										<tr>
-											<th scope="row">Chromosomen per eindcel</th>
-											<td>46 (twee sets)</td>
-											<td>23 (één set)</td>
+											<th scope="row">Allel</th>
+											<td>Een variant van een gen</td>
+										</tr>
+										<tr>
+											<th scope="row">Homozygoot</th>
+											<td>Twee gelijke allelen</td>
+										</tr>
+										<tr>
+											<th scope="row">Heterozygoot</th>
+											<td>Twee verschillende allelen</td>
 										</tr>
 									</tbody>
 								</table>
-							</div>
-							<p class="card-text">
-								Een cel met twee sets chromosomen heet <strong>diploïd</strong>. Een cel met één
-								set heet <strong>haploïd</strong>. Uit één voorlopercel kunnen door meiose vier
-								zaadcellen ontstaan. Bij de vorming van eicellen ontstaat doorgaans één
-								functionele eicel met daarnaast kleine cellen die poollichaampjes heten.
-							</p>
+								<p class="card-text">
+									Het fenotype wordt niet uitsluitend bepaald door het genotype. Ook omgevingsfactoren
+									spelen een rol.
+								</p>
+								<p class="card-text">
+									Lichaamslengte is bijvoorbeeld afhankelijk van genetische aanleg, maar ook van
+									voeding, gezondheid en leefomstandigheden tijdens de jeugd.
+								</p>
+	                        </div>
+                    </section>
 
-							<h3 class="h5 mt-4">Twee delingen en crossing-over</h3>
-							<ol>
-								<li>De cel kopieert het DNA. Elk chromosoom bestaat nu uit twee zusterchromatiden.</li>
-								<li>In meiose I gaan de twee homologe chromosomen van elk paar uit elkaar.</li>
-								<li>In meiose II gaan de twee zusterchromatiden van elk chromosoom uit elkaar.</li>
-							</ol>
-							<p class="card-text">
-								Vroeg in meiose I kunnen chromatiden van de twee homologe chromosomen stukken
-								DNA uitwisselen. Dat heet <strong>crossing-over</strong> of recombinatie.
-								Daardoor kan een chromosoom dat jij doorgeeft DNA van allebei je ouders bevatten.
-							</p>
-							<p class="card-text">
-								De 23 chromosomenparen verdelen zich onafhankelijk van elkaar. Door die verdeling
-								alleen zijn per ouder 2<sup>23</sup>, ruim 8 miljoen, combinaties mogelijk.
-								Bij bevruchting levert dat samen 2<sup>46</sup> combinaties op, ruim 70 biljoen.
-								Crossing-over en nieuwe mutaties vergroten de variatie verder.
-							</p>
+                    <section class="card border-secondary w-100 mb-4" id="dominante-en-recessieve-allelen">
+                        <div class="card-header">
+                            <h2 class="h3 mb-0">Dominante en recessieve allelen</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>De Oostenrijkse monnik Gregor Mendel (1822–1884) ontdekte met proeven op erwtenplanten
+                                een aantal basisregels van erfelijkheid. Hij wordt daarom gezien als een van de
+                                grondleggers van de genetica.
+                            </p>
 
-							<hr class="themed-hr">
+                            <h3 class="h4 mt-4">Volledige dominantie</h3>
+                            <p>Bij volledige dominantie is één exemplaar van het dominante allel voldoende om de
+                                bijbehorende eigenschap te laten zien. In het voorbeeld staat <strong>A</strong> voor
+                                het dominante allel en <strong>a</strong> voor het recessieve allel. De termen
+                                beschrijven hoe allelen tot uiting komen bij een bepaalde eigenschap.</p>
+                            <table class="table table-bordered align-middle">
+                                <caption class="visually-hidden">Genotypen bij volledige dominantie</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Genotype</th>
+                                        <th scope="col">Fenotype</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <th scope="row">AA</th>
+                                        <td>Dominant</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Aa</th>
+                                        <td>Dominant</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">aa</th>
+                                        <td>Recessief</td>
+                                    </tr>
+                                </tbody>
+                            </table>
 
-							<h2 class="h4 card-title mb-3" id="mutaties">Wat is een genetische mutatie?</h2>
-							<p class="card-text">
-								Een <strong>mutatie</strong> is een verandering in het DNA. Zo'n verandering
-								kan spontaan ontstaan bij het kopiëren van DNA. Ook uv-straling, ioniserende
-								straling en bepaalde stoffen kunnen het DNA beschadigen.
-							</p>
-							<h3 class="h5 mt-4">Soorten mutaties</h3>
-							<ul>
-								<li><strong>Substitutie.</strong> Een DNA-letter wordt vervangen.</li>
-								<li><strong>Insertie.</strong> Er komt DNA bij.</li>
-								<li><strong>Deletie.</strong> Er verdwijnt een stukje DNA.</li>
-								<li><strong>Duplicatie.</strong> Van een stukje DNA komt er een extra kopie.</li>
-								<li><strong>Inversie.</strong> Een DNA-fragment komt in omgekeerde richting te liggen.
-								</li>
-								<li><strong>Translocatie.</strong> Een chromosoomfragment verhuist naar een andere plek.
-								</li>
-								<li><strong>Repeat-expansie.</strong> Een kort stukje DNA wordt vaker achter elkaar
-									herhaald.</li>
-							</ul>
+                            <h3 class="h4 mt-4">Recessieve erfelijkheid</h3>
+                            <p>In dit model zie je de recessieve eigenschap bij twee recessieve allelen. Iemand met
+                                genotype <strong>Aa</strong> bij wie alleen het recessieve allel een ziekte kan
+                                veroorzaken, is <strong>drager</strong>. Die persoon kan het allel doorgeven aan een
+                                kind en heeft de aandoening in dit model zelf niet.</p>
 
-							<h3 class="h5 mt-4">Gevolgen voor eiwitten en erfelijkheid</h3>
-							<p class="card-text">
-								Veel veranderingen hebben geen merkbaar effect. Het gevolg hangt onder meer af van
-								de plek in het DNA. In een eiwitcoderend deel van een gen zijn er verschillende
-								gevolgen:
-							</p>
-							<ul>
-								<li><strong>Synoniem.</strong> De DNA-letters veranderen, maar het aminozuur blijft
-									hetzelfde.</li>
-								<li><strong>Missense.</strong> Het eiwit krijgt op die plek een ander aminozuur.</li>
-								<li><strong>Nonsense.</strong> Er ontstaat te vroeg een stopsignaal voor de aanmaak van
-									het eiwit.</li>
-								<li><strong>Frameshift.</strong> Het DNA wordt vanaf die plek in andere groepjes van
-									drie gelezen.</li>
-							</ul>
-							<p class="card-text">
-								Ook buiten het eiwitcoderende deel kan een mutatie invloed hebben, bijvoorbeeld
-								op hoe de cel het RNA verwerkt of hoeveel eiwit een gen laat maken.
-							</p>
-							<p class="card-text">
-								Een <strong>somatische mutatie</strong> ontstaat in een lichaamscel en wordt
-								doorgaans niet doorgegeven aan kinderen. Zo'n mutatie kan bijvoorbeeld bijdragen
-								aan kanker. Een <strong>kiembaanmutatie</strong> ontstaat in een geslachtscel of
-								een voorlopercel daarvan en kan wél worden doorgegeven.
-							</p>
-							<p class="card-text">
-								<a
-									href="https://medlineplus.gov/genetics/understanding/mutationsanddisorders/possiblemutations/">Meer
-									over DNA-varianten bij MedlinePlus</a>.
-							</p>
+                            <h3 class="h4 mt-4" id="interactief-kruisingsschema">Het kruisingsschema van Punnett</h3>
+                            <p>Een kruisingsschema toont welke combinaties van allelen een kind kan erven. Elke ouder
+                                geeft in dit voorbeeld één allel door. Bij een vader met <strong>AA</strong> en een
+                                moeder met <strong>Aa</strong> heeft elk kind 50% kans op <strong>AA</strong> en 50%
+                                kans op <strong>Aa</strong>.</p>
 
-							<hr class="themed-hr">
+                            <figure class="figure d-block text-center my-4">
+                                <img class="figure-img img-fluid erfelijkheid-illustratie bg-white border rounded"
+                                    src="assets/images/kruisingsschema-punnett.svg" width="320" height="226"
+                                    loading="lazy"
+                                    alt="Punnett-schema voor AA bij de vader en Aa bij de moeder. Twee van de vier vakken bevatten AA en twee bevatten Aa.">
+                                <figcaption class="figure-caption">Kruisingsschema voor een vader met AA en een moeder
+                                    met Aa. Schema uit de ChatGPT-conversatie ‘Deel 4 – Erfelijkheid’.</figcaption>
+                            </figure>
 
-							<h2 class="h4 card-title mb-3" id="sca3">Praktijkvoorbeeld SCA3</h2>
-							<p class="card-text">
-								SCA3 (de ziekte van Machado-Joseph) is een erfelijke vorm van
-								spinocerebellaire ataxie. Bij SCA3 is een stukje DNA met de letters CAG te vaak
-								herhaald in het <strong>ATXN3</strong>-gen op chromosoom 14. Daardoor bevat het
-								eiwit ataxine-3 een te lange reeks van het aminozuur glutamine. Dit kan bepaalde
-								zenuwcellen beschadigen.
-							</p>
-							<p class="card-text">
-								SCA3 erft <strong>autosomaal dominant</strong> over. Als één ouder één
-								ziekteveroorzakend allel heeft en de andere ouder geen, heeft elk kind 50% kans
-								om dat allel te erven. Bij overdracht kan de reeks CAG-herhalingen langer
-								worden. Daardoor kunnen klachten in de volgende generatie eerder beginnen.
-								Dat heet <strong>anticipatie</strong>.
-								<a href="https://medlineplus.gov/genetics/condition/spinocerebellar-ataxia-type-3/">Meer
-									over SCA3 bij MedlinePlus</a>.
-							</p>
-							<p style="opacity: 0.7;">
-								<a href="erfelijke-ziekten.html"><i>Lees meer over Erfelijke ziekten</i> →</a>
-							</p>
+                            <div id="kruising">
+                                <fieldset class="mb-3" id="punnett-keuzes" hidden>
+                                    <legend class="h5">Kies de genotypen van de ouders</legend>
+                                    <div class="row g-3">
+                                        <div class="col-sm-6">
+                                            <label class="form-label" for="genotype-vader">Genotype van de vader</label>
+                                            <select class="form-select" id="genotype-vader">
+                                                <option value="AA">AA</option>
+                                                <option value="Aa" selected>Aa</option>
+                                                <option value="aa">aa</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-sm-6">
+                                            <label class="form-label" for="genotype-moeder">Genotype van de
+                                                moeder</label>
+                                            <select class="form-select" id="genotype-moeder">
+                                                <option value="AA">AA</option>
+                                                <option value="Aa" selected>Aa</option>
+                                                <option value="aa">aa</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </fieldset>
+                                <table class="table table-bordered text-center align-middle" id="punnett-tabel">
+                                    <caption class="caption-top">Allelen van de vader in de rijen en van de moeder in de
+                                        kolommen.</caption>
+                                    <thead>
+                                        <tr>
+                                            <td></td>
+                                            <th scope="col">A</th>
+                                            <th scope="col">a</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <th scope="row">A</th>
+                                            <td>AA</td>
+                                            <td>Aa</td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">a</th>
+                                            <td>Aa</td>
+                                            <td>aa</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <p id="punnett-kansen" class="fw-semibold" role="status" aria-atomic="true">Bij Aa × Aa
+                                    heeft elk kind 25% kans op AA, 50% op Aa en 25% op aa. De kans op het dominante
+                                    fenotype is 75% en op het recessieve fenotype 25%.</p>
+                            </div>
+                            <p>Bij twee ouders met <strong>Aa</strong> heeft ieder kind 25% kans op <strong>aa</strong>.
+                                Die kans geldt opnieuw bij elke zwangerschap, ook als eerdere kinderen
+                                <strong>aa</strong> hebben.</p>
 
-							<hr class="themed-hr">
+                            <h3 class="h4 mt-4">Andere vormen van erfelijkheid</h3>
+                            <ul>
+                                <li><strong>Onvolledige dominantie.</strong> De combinatie van twee allelen geeft een
+                                    tussenvorm.</li>
+                                <li><strong>Codominantie.</strong> Beide allelen komen tot uiting, zoals bij bloedgroep
+                                    AB.</li>
+                                <li><strong>Polygene erfelijkheid.</strong> Meerdere genen dragen bij aan een
+                                    eigenschap, bijvoorbeeld oogkleur of huidskleur.</li>
+                                <li><strong>Geslachtsgebonden erfelijkheid.</strong> Het betrokken gen ligt op een
+                                    geslachtschromosoom.</li>
+                                <li><strong>Mitochondriale erfelijkheid.</strong> DNA uit de mitochondriën wordt vrijwel
+                                    altijd via de eicel doorgegeven.</li>
+                                <li><strong>Multifactoriële erfelijkheid.</strong> Genen en omgeving spelen samen een
+                                    rol, bijvoorbeeld bij lichaamslengte en cognitieve vaardigheden.</li>
+                            </ul>
+                            <p class="mb-0"><a href="dominant-en-recessief.html">Lees verder over dominante en
+                                    recessieve erfelijkheid</a>.</p>
+                        </div>
+                    </section>
 
-							<h2 class="h4 card-title mb-3" id="samenvatting">Samenvatting</h2>
-							<ul>
-								<li>Je erft DNA van beide biologische ouders. Een allel is een versie van een gen.</li>
-								<li>Je genotype is de combinatie van allelen die je hebt. Je fenotype is wat je kunt
-									zien of meten.</li>
-								<li>Bij volledige dominantie is één dominant allel genoeg. Een recessieve eigenschap zie
-									je bij twee recessieve allelen.</li>
-								<li>Door meiose hebben eicellen en zaadcellen elk één set van 23 chromosomen. Bij de
-									bevruchting komen twee sets samen.</li>
-								<li>Door crossing-over kunnen chromosomen stukken DNA uitwisselen. Zo ontstaan nieuwe
-									combinaties van allelen.</li>
-								<li>Een mutatie verandert DNA. Via een eicel of zaadcel kan die verandering aan een kind
-									worden doorgegeven.</li>
-							</ul>
+                    <section class="card border-secondary w-100 mb-4" id="chromosomen">
+                        <div class="card-header">
+                            <h2 class="h3 mb-0">Chromosomen van vader en moeder</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>Op een <strong>karyogram</strong> staan de chromosomen van een cel gerangschikt. De 46
+                                chromosomen vormen doorgaans 22 paren gewone chromosomen (<strong>autosomen</strong>) en
+                                één paar geslachtschromosomen.</p>
+                            <figure class="figure d-block text-center my-4">
+                                <img class="figure-img img-fluid erfelijkheid-illustratie rounded"
+                                    src="assets/images/karyogram-46-xy.jpg" width="2350" height="1800" loading="lazy"
+                                    alt="Karyogram met 22 genummerde paren autosomen en daarnaast een X- en een Y-chromosoom.">
+                                <figcaption class="figure-caption">Menselijk karyogram met 46 chromosomen (46,XY). Foto
+                                    van het National Cancer Institute, publiek domein. <a
+                                        href="https://commons.wikimedia.org/wiki/File:Karyotype_(normal).jpg">Bron op
+                                        Wikimedia Commons</a>.</figcaption>
+                            </figure>
+                            <p>XX komt doorgaans voor bij vrouwen en XY bij mannen. Ook andere combinaties komen voor.
+                                Een eicel bevat meestal één X-chromosoom. Een zaadcel bevat meestal één X-chromosoom of
+                                één Y-chromosoom.</p>
 
+                            <h3 class="h4 mt-4">Homologe chromosomen</h3>
+                            <p>De twee chromosomen van een autosomaal paar heten <strong>homologe chromosomen</strong>.
+                                Ze dragen doorgaans dezelfde genen op dezelfde plekken. Zo’n plek op een chromosoom heet
+                                een <strong>locus</strong>. De allelen op een locus kunnen per chromosoom verschillen.
+                            </p>
+                            <figure class="figure d-block text-center my-4">
+                                <img class="figure-img img-fluid erfelijkheid-illustratie bg-white border rounded"
+                                    src="assets/images/homologe-chromosomen.svg" width="340" height="230" loading="lazy"
+                                    alt="Twee homologe chromosomen met drie loci. Het chromosoom van de vader draagt A, B en c. Dat van de moeder draagt a, B en C.">
+                                <figcaption class="figure-caption">Op locus 1 en 3 verschillen de allelen (Aa en Cc). Op
+                                    locus 2 zijn ze gelijk (BB).</figcaption>
+                            </figure>
+                        </div>
+                    </section>
 
-						</div>
-					</div><!-- /card -->
+                    <section class="card border-secondary w-100 mb-4" id="meiose">
+                        <div class="card-header">
+                            <h2 class="h3 mb-0">Meiose en geslachtscellen</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>Mitose zorgt voor groei en herstel. Meiose halveert het aantal chromosomen bij de vorming
+                                van geslachtscellen. Een cel met twee sets chromosomen heet <strong>diploïd</strong>.
+                                Een cel met één set heet <strong>haploïd</strong>.</p>
+                            <div class="table-responsive" role="region"
+                                aria-label="Tabel met kenmerken van mitose en meiose" tabindex="0">
+                                <table class="table table-bordered align-middle">
+                                    <caption class="visually-hidden">Mitose en meiose bij mensen</caption>
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">Kenmerk</th>
+                                            <th scope="col">Mitose</th>
+                                            <th scope="col">Meiose</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <th scope="row">Functie</th>
+                                            <td>Groei en herstel</td>
+                                            <td>Vorming van geslachtscellen</td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">Aantal delingen</th>
+                                            <td>1</td>
+                                            <td>2</td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">Aantal eindcellen in het basismodel</th>
+                                            <td>2</td>
+                                            <td>4</td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">Chromosomen per eindcel</th>
+                                            <td>46</td>
+                                            <td>23</td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">Genetische variatie</th>
+                                            <td>Eindcellen hebben doorgaans hetzelfde DNA</td>
+                                            <td>Eindcellen krijgen meestal verschillende combinaties van allelen</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <p>Bij de vorming van zaadcellen kunnen uit één voorlopercel vier zaadcellen ontstaan. Bij
+                                de vorming van eicellen ontstaat doorgaans één functionele eicel, samen met kleine
+                                cellen die <strong>poollichaampjes</strong> heten.</p>
 
-				</div>
-			</div>
-		</div>
-	</main>
+                            <h3 class="h4 mt-4">De twee delingen</h3>
+                            <ol>
+                                <li>De cel kopieert het DNA. Elk chromosoom bestaat nu uit twee zusterchromatiden, de
+                                    kopieën van een chromosoom.</li>
+                                <li>Tijdens <strong>meiose I</strong> gaan de twee homologe chromosomen van elk paar uit
+                                    elkaar.</li>
+                                <li>Tijdens <strong>meiose II</strong> gaan de twee zusterchromatiden van elk chromosoom
+                                    uit elkaar.</li>
+                            </ol>
+                            <figure class="figure d-block text-center my-4">
+                                <img class="figure-img img-fluid erfelijkheid-illustratie bg-white border rounded"
+                                    src="assets/images/meiose.svg" width="340" height="375" loading="lazy"
+                                    alt="Een uitgangscel met gekopieerd DNA deelt zich eerst in twee cellen. Na de tweede deling hebben vier cellen elk één set van 23 chromosomen.">
+                                <figcaption class="figure-caption">Vereenvoudigde meiose met één getekend
+                                    chromosomenpaar, zonder crossing-over. Schema uit de ChatGPT-conversatie ‘Deel 4 –
+                                    Erfelijkheid’.</figcaption>
+                            </figure>
 
-	<footer class="text-center py-3 border-top">
-		<p>&copy; 2026 - samenleving</p>
-	</footer>
+                            <h3 class="h4 mt-4">Crossing-over</h3>
+                            <p>Vroeg in meiose I kunnen chromatiden van twee homologe chromosomen overeenkomstige
+                                stukken DNA uitwisselen. Dit heet <strong>crossing-over</strong> en is een vorm van
+                                genetische recombinatie. Een chromosoom dat jij doorgeeft, kan daardoor stukken DNA van
+                                allebei je ouders bevatten.</p>
+                            <figure class="figure d-block text-center my-4">
+                                <img class="figure-img img-fluid erfelijkheid-illustratie bg-white border rounded"
+                                    src="assets/images/crossing-over.svg" width="340" height="185" loading="lazy"
+                                    alt="Twee chromatiden van verschillende homologe chromosomen kruisen elkaar en wisselen een DNA-segment uit. Twee andere chromatiden veranderen niet.">
+                                <figcaption class="figure-caption">Uitwisseling van DNA tussen twee
+                                    niet-zusterchromatiden. Schema uit de ChatGPT-conversatie ‘Deel 4 – Erfelijkheid’.
+                                </figcaption>
+                            </figure>
 
-	<a href="#" aria-label="Naar boven" class="back-to-top d-flex align-items-center justify-content-center">&#8593;</a>
+                            <h3 class="h4 mt-4">Genetische verschillen tussen kinderen</h3>
+                            <p>De chromosomenparen verdelen zich bij meiose onafhankelijk van elkaar. Door die verdeling
+                                alleen kan één ouder 2<sup>23</sup> chromosoomcombinaties doorgeven, oftewel 8.388.608.
+                                Bij twee ouders levert dit samen 2<sup>46</sup> mogelijke combinaties op, oftewel
+                                70.368.744.177.664 (ruim 70 biljoen). Crossing-over en nieuwe mutaties vergroten de
+                                variatie verder. Daarom verschillen broers en zussen met dezelfde ouders meestal
+                                genetisch van elkaar.</p>
+                        </div>
+                    </section>
 
-	<!-- JS Plugins -->
-	<script src="assets/plugins/jQuery/jquery.min.js"></script>
-	<script src="assets/plugins/bootstrap/bootstrap.min.js" async></script>
+                    <section class="card border-secondary w-100 mb-4" id="mutaties">
+                        <div class="card-header">
+                            <h2 class="h3 mb-0">Genetische mutaties</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>Een <strong>mutatie</strong> is een verandering in het DNA. Een mutatie kan spontaan
+                                ontstaan bij het kopiëren van DNA. Ook uv-straling, ioniserende straling en bepaalde
+                                chemische stoffen kunnen het DNA beschadigen.</p>
 
-	<!-- Main Script -->
-	<script src="assets/js/script.js"></script>
-	<script>
-		{
-			const vader = document.getElementById('genotype-vader');
-			const moeder = document.getElementById('genotype-moeder');
-			const tabel = document.getElementById('punnett-tabel');
-			const kolomkoppen = tabel.tHead.rows[0].cells;
-			const rijen = tabel.tBodies[0].rows;
-			const kansen = document.getElementById('punnett-kansen');
+                            <h3 class="h4 mt-4">Soorten mutaties</h3>
+                            <figure class="my-4">
+                                <table class="table table-bordered align-middle mb-2"
+                                    aria-label="Voorbeelden van veranderingen in de volgorde van DNA-letters">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">Verandering</th>
+                                            <th scope="col">DNA-letters</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <th scope="row">Oorspronkelijk</th>
+                                            <td><code>ATGCAATGC</code></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">Substitutie (vervanging)</th>
+                                            <td><code>ATG<strong>G</strong>AATGC</code></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">Insertie (toevoeging)</th>
+                                            <td><code>ATGC<strong>C</strong>AATGC</code></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">Deletie (verwijdering)</th>
+                                            <td><code>ATG<strong>–</strong>AATGC</code></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <figcaption class="figure-caption">Bij substitutie verandert de vierde letter van C in
+                                    G. Bij insertie komt er na de vierde letter een C bij. In de laatste rij markeert
+                                    het streepje de verwijderde C. Overgenomen uit de ChatGPT-conversatie ‘Deel 4 –
+                                    Erfelijkheid’.</figcaption>
+                            </figure>
+                            <p>Bij grotere veranderingen kan een stukje DNA worden verdubbeld
+                                (<strong>duplicatie</strong>), omgekeerd (<strong>inversie</strong>) of naar een andere
+                                plek verhuizen (<strong>translocatie</strong>). Als een korte reeks DNA-letters vaker
+                                achter elkaar voorkomt, heet dat een <strong>repeat-expansie</strong>.</p>
 
-			function werkKruisingsschemaBij() {
-				const aantallen = { AA: 0, Aa: 0, aa: 0 };
+                            <h3 class="h4 mt-4">Gevolgen voor eiwitten</h3>
+                            <p>Veel mutaties hebben geen merkbaar effect. Het gevolg hangt onder meer af van de plek in
+                                het DNA. Als een verandering optreedt in een deel van een gen dat voor een eiwit
+                                codeert, kan het effect verschillen.</p>
+                            <ul>
+                                <li><strong>Synonieme mutatie.</strong> De DNA-letters veranderen en coderen nog steeds
+                                    voor hetzelfde aminozuur.</li>
+                                <li><strong>Missense-mutatie.</strong> Het eiwit krijgt op die plek een ander aminozuur.
+                                </li>
+                                <li><strong>Nonsense-mutatie.</strong> Er ontstaat te vroeg een stopsignaal voor de
+                                    aanmaak van het eiwit.</li>
+                                <li><strong>Frameshift-mutatie.</strong> Een toevoeging of verwijdering verschuift de
+                                    groepjes van drie letters waarin de cel de code leest.</li>
+                            </ul>
+                            <p>Ook veranderingen in intronen of in DNA dat de werking van genen regelt, kunnen gevolgen
+                                hebben. Ze kunnen bijvoorbeeld veranderen hoe de cel het RNA verwerkt of hoeveel eiwit
+                                de cel maakt.</p>
 
-				for (const [kolom, allel] of Array.from(moeder.value).entries()) {
-					kolomkoppen[kolom + 1].textContent = allel;
-				}
+                            <h3 class="h4 mt-4">Somatische mutaties en kiembaanmutaties</h3>
+                            <p>Een <strong>somatische mutatie</strong> ontstaat in een lichaamscel. Zo’n mutatie kan
+                                bijvoorbeeld bijdragen aan kanker en blijft doorgaans beperkt tot de persoon bij wie ze
+                                ontstaat. Een <strong>kiembaanmutatie</strong> ontstaat in een eicel, zaadcel of een
+                                voorlopercel daarvan. Via de eicel of zaadcel kan die verandering worden doorgegeven en
+                                bijvoorbeeld een erfelijke aandoening veroorzaken.</p>
+                        </div>
+                    </section>
 
-				for (const [rij, allelVader] of Array.from(vader.value).entries()) {
-					const cellen = rijen[rij].cells;
-					cellen[0].textContent = allelVader;
+                    <section class="card border-secondary w-100 mb-4" id="sca3">
+                        <div class="card-header">
+                            <h2 class="h3 mb-0">Praktijkvoorbeeld ADCA en SCA3</h2>
+                        </div>
+                        <div class="card-body">
+                            <p><abbr title="Autosomaal dominante cerebellaire ataxie">ADCA</abbr> is een verzamelnaam
+                                voor erfelijke vormen van ataxie die autosomaal dominant overerven. Daarbij raken onder
+                                meer de coördinatie en het evenwicht verstoord. Een voorbeeld is spinocerebellaire
+                                ataxie type 3 (SCA3), ook wel de ziekte van Machado-Joseph.</p>
+                            <p>Het <strong>ATXN3</strong>-gen op chromosoom 14 bevat de informatie voor het eiwit
+                                ataxine-3. In dit gen wordt het stukje DNA met de letters <strong>CAG</strong> een
+                                aantal keer herhaald. Elk groepje CAG staat voor het aminozuur glutamine. Bij SCA3 is de
+                                reeks CAG-herhalingen te lang. Daardoor bevat het eiwit een te lange reeks glutamine,
+                                wat bepaalde zenuwcellen kan beschadigen.</p>
+                            <figure class="my-4">
+                                <dl class="mb-2">
+                                    <dt>Normaal allel</dt>
+                                    <dd><code>CAG CAG CAG …</code><br>Ataxine-3 met een glutamineketen van normale
+                                        lengte.</dd>
+                                    <dt>Ziekteveroorzakend allel</dt>
+                                    <dd><code>CAG CAG CAG CAG CAG CAG …</code><br>Ataxine-3 met een te lange
+                                        glutamineketen.</dd>
+                                </dl>
+                                <figcaption class="figure-caption">Vereenvoudigde weergave van een repeat-expansie. De
+                                    reeks toont schematisch dat er meer herhalingen zijn. Overgenomen uit de
+                                    ChatGPT-conversatie ‘Deel 4 – Erfelijkheid’.</figcaption>
+                            </figure>
+                            <p>SCA3 erft <strong>autosomaal dominant</strong> over. Als één ouder één ziekteveroorzakend
+                                allel heeft en de andere ouder er geen heeft, heeft elk kind 50% kans om dat allel te
+                                erven. Bij de overdracht kan de reeks CAG-herhalingen langer worden. Daardoor kunnen
+                                klachten in de volgende generatie eerder beginnen. Dit heet
+                                <strong>anticipatie</strong>.</p>
+                            <p class="mb-0"><a href="adca.html">Lees verder over ADCA en andere SCA-varianten</a>.</p>
+                        </div>
+                    </section>
 
-					for (const [kolom, allelMoeder] of Array.from(moeder.value).entries()) {
-						const genotype = [allelVader, allelMoeder].sort().join('');
-						cellen[kolom + 1].textContent = genotype;
-						aantallen[genotype]++;
-					}
-				}
+                    <section class="card border-secondary w-100 mb-4" id="samenvatting">
+                        <div class="card-header">
+                            <h2 class="h3 mb-0">Samenvatting</h2>
+                        </div>
+                        <div class="card-body">
+                            <ul>
+                                <li>Je erft DNA van beide biologische ouders. Een gen ligt op een plek die we een locus
+                                    noemen. Een allel is een versie van een gen.</li>
+                                <li>Je genotype beschrijft welke allelen je hebt. Je fenotype is wat je kunt waarnemen
+                                    of meten. Heb je twee gelijke allelen, dan ben je homozygoot voor die plek. Bij twee
+                                    verschillende allelen ben je heterozygoot.</li>
+                                <li>Bij volledige dominantie is één dominant allel genoeg. De recessieve eigenschap zie
+                                    je bij twee recessieve allelen.</li>
+                                <li>Mitose maakt nieuwe cellen voor groei en herstel. Meiose maakt eicellen en
+                                    zaadcellen met één set van 23 chromosomen (haploïd). Bij bevruchting komen twee sets
+                                    bij elkaar (diploïd).</li>
+                                <li>Bij crossing-over wisselen twee chromosomen van hetzelfde paar stukken DNA uit. Zo
+                                    ontstaan nieuwe combinaties van allelen.</li>
+                                <li>Een mutatie verandert DNA. Bij een repeat-expansie wordt een stukje DNA vaker
+                                    herhaald. Wanneer een erfelijke aandoening daardoor in de volgende generatie eerder
+                                    begint, heet dat anticipatie.</li>
+                            </ul>
+                        </div>
+                    </section>
 
-				const recessief = aantallen.aa * 25;
-				kansen.textContent = `Genotypen per kind: ${aantallen.AA * 25}% AA, ${aantallen.Aa * 25}% Aa en ${recessief}% aa. `
-					+ `Fenotypen: ${100 - recessief}% dominant en ${recessief}% recessief.`;
-			}
+                  </article>
+            </div>
+        </div>
+    </main>
 
-			vader.addEventListener('change', werkKruisingsschemaBij);
-			moeder.addEventListener('change', werkKruisingsschemaBij);
-			window.addEventListener('pageshow', werkKruisingsschemaBij);
-			werkKruisingsschemaBij();
-			document.getElementById('punnett-keuzes').hidden = false;
-		}
-	</script>
+    <footer class="text-center py-3 border-top">
+        <p>&copy; 2026 - samenleving</p>
+    </footer>
 
-	<!-- Default Statcounter code for Wandelfoto's
-http://wandelfotos.eu -->
-	<script>
-		var sc_project = 1694821;
-		var sc_invisible = 1;
-		var sc_security = "35660a5c";
-	</script>
-	<script src="https://www.statcounter.com/counter/counter.js" async></script>
-	<noscript>
-		<div class="statcounter"><a title="Web Analytics" href="https://statcounter.com/" target="_blank"><img
-					class="statcounter" src="https://c.statcounter.com/1694821/0/35660a5c/1/" alt="Web Analytics"
-					referrerPolicy="no-referrer-when-downgrade"></a></div>
-	</noscript>
-	<!-- End of Statcounter Code -->
+    <a href="#" class="back-to-top d-flex align-items-center justify-content-center"
+        aria-label="Terug naar boven">&#8593;</a>
 
+    <script src="assets/plugins/jQuery/jquery.min.js"></script>
+    <script src="assets/plugins/bootstrap/bootstrap.min.js" async></script>
+    <script src="assets/js/script.js"></script>
+    <script>
+        const kruising = document.getElementById('kruising');
+        const vader = document.getElementById('genotype-vader');
+        const moeder = document.getElementById('genotype-moeder');
+        const tabel = document.getElementById('punnett-tabel');
+        const kolomkoppen = tabel.tHead.rows[0].cells;
+        const rijen = tabel.tBodies[0].rows;
+        const kansenTekst = document.getElementById('punnett-kansen');
+
+        function werkKruisingsschemaBij() {
+            const kansen = { AA: 0, Aa: 0, aa: 0 };
+            const allelenMoeder = [...moeder.value];
+
+            allelenMoeder.forEach((allel, kolom) => {
+                kolomkoppen[kolom + 1].textContent = allel;
+            });
+            [...vader.value].forEach((allelVader, rij) => {
+                const cellen = rijen[rij].cells;
+                cellen[0].textContent = allelVader;
+                allelenMoeder.forEach((allelMoeder, kolom) => {
+                    const genotype = [allelVader, allelMoeder].sort().join('');
+                    cellen[kolom + 1].textContent = genotype;
+                    kansen[genotype] += 25;
+                });
+            });
+
+            kansenTekst.textContent = `Bij ${vader.value} × ${moeder.value} heeft elk kind ${kansen.AA}% kans op AA, ${kansen.Aa}% op Aa en ${kansen.aa}% op aa. `
+                + `De kans op het dominante fenotype is ${100 - kansen.aa}% en op het recessieve fenotype ${kansen.aa}%.`;
+        }
+
+        const quiz = document.getElementById('quiz');
+        const vragen = quiz.querySelectorAll('fieldset');
+        const score = document.getElementById('quiz-score');
+
+        function beoordeelQuiz() {
+            let beantwoord = 0;
+            let goed = 0;
+
+            vragen.forEach(vraag => {
+                const keuze = vraag.querySelector(':checked');
+                const feedback = vraag.querySelector('output');
+                let bericht = '';
+
+                if (keuze) {
+                    const juist = keuze.value === '1';
+                    beantwoord++;
+                    goed += Number(juist);
+                    bericht = juist ? 'Juist.' : 'Probeer het opnieuw.';
+                }
+
+                if (feedback.value !== bericht) {
+                    feedback.value = bericht;
+                }
+            });
+
+            score.textContent = `${beantwoord} van ${vragen.length} vragen beantwoord, ${goed} goed.`;
+        }
+
+        kruising.addEventListener('change', werkKruisingsschemaBij);
+        quiz.addEventListener('change', beoordeelQuiz);
+        quiz.addEventListener('reset', () => setTimeout(beoordeelQuiz, 0));
+        window.addEventListener('pageshow', () => {
+            werkKruisingsschemaBij();
+            beoordeelQuiz();
+        });
+        werkKruisingsschemaBij();
+        beoordeelQuiz();
+        document.getElementById('punnett-keuzes').hidden = false;
+        document.getElementById('quiz-resultaat').hidden = false;
+    </script>
+
+    <!-- Statcounter -->
+    <script>
+        var sc_project = 1694821;
+        var sc_invisible = 1;
+        var sc_security = "35660a5c";
+    </script>
+    <script src="https://www.statcounter.com/counter/counter.js" async></script>
+    <noscript>
+        <div class="statcounter">
+            <a href="https://statcounter.com/" target="_blank" rel="noopener">
+                <img class="statcounter" src="https://c.statcounter.com/1694821/0/35660a5c/1/"
+                    alt="Statcounter-webstatistieken" referrerpolicy="no-referrer-when-downgrade">
+            </a>
+        </div>
+    </noscript>
 </body>
 
 </html>
